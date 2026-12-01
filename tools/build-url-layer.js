@@ -415,6 +415,81 @@ fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml);
 fs.writeFileSync(path.join(ROOT, 'robots.txt'),
   `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${ORIGIN}/sitemap.xml\n`);
 
+// llms.txt (1 Dec 2026, James): a plain-text map of the site for AI assistants (llmstxt.org format).
+// Every word in it is already published on the site (page titles, meta descriptions, footer text),
+// and it lists only live pages and approved posts, so it follows approvals exactly like the sitemap.
+{
+  const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
+  const dec = (t) => String(t).replace(/&amp;/g, '&').replace(/&#0?39;|&rsquo;|&#8217;/g, "'").replace(/&quot;/g, '"')
+    .replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+  const meta = (html) => ({
+    title: dec((/<title>([^<]*)<\/title>/i.exec(html) || [, ''])[1]).replace(/\s*\|\s*TopQuote\s*$/i, ''),
+    desc: dec((/<meta\s+name="description"\s+content="([^"]*)"/i.exec(html) || [, ''])[1]),
+  });
+  const item = (url, html, title) => {
+    const m = meta(html);
+    // many live meta descriptions are cut off mid-sentence (or end in an ellipsis): keep whole sentences only
+    const cut = (m.desc.replace(/\s*(…|\.\.\.)$/, '').match(/^.*[.!?](?=\s)/) || [''])[0];
+    const desc = (/[.!?]$/.test(m.desc) ? m.desc : cut).replace(/\s+[–—]\s+/g, ', ').replace(/[–—]/g, '-');
+    // no en/em dashes (house style): a spaced dash in an old post title becomes a colon
+    const t = (title || m.title).replace(/\s+[–—]\s+/g, ': ').replace(/[–—]/g, '-');
+    return `- [${t}](${ORIGIN}${url})${desc ? ': ' + desc : ''}`;
+  };
+  const page = (url) => {
+    if (!PAGES[url] || DRAFT_PAGES.includes(url)) throw new Error(`llms.txt: ${url} is not a live page`);
+    return item(url, read(PAGES[url]));
+  };
+  const home = read('Home Page.dc.html');
+  const reg = dec((/Top Quote Limited is an appointed representative[^<]*?Financial Conduct Authority\./i.exec(home) || [''])[0]);
+  const co = dec((/Top Quote Limited is registered in England[^<]*/i.exec(home) || [''])[0]);
+  const tel = dec((/href="tel:[^"]*"[^>]*>([^<]+)</i.exec(home) || [, ''])[1]);
+  if (!reg || !co || !tel) throw new Error('llms.txt: footer regulatory, company or phone text not found on Home Page.dc.html');
+
+  const bySlug = Object.fromEntries(manifest.map((p) => [p.slug, p]));
+  const guides = [], other = [];
+  for (const s of liveSlugs) {
+    const html = read(`blog-${s}.html`);
+    const card = html.slice(html.indexOf('class="tq-ac"'), html.indexOf('</article>', html.indexOf('class="tq-ac"')));
+    const entry = { date: (bySlug[s] && bySlug[s].date) || '', line: item('/blog-' + s, html, bySlug[s] && dec(bySlug[s].title)) };
+    (/line-height:1\.15;">Tanweer Hussain</.test(card) ? guides : other).push(entry);
+  }
+  const newest = (a, b) => (b.date > a.date ? 1 : b.date < a.date ? -1 : 0);
+  const SERVICES = ['/life-insurance', '/critical-illness', '/income-protection', '/family-life-insurance',
+    '/life-insurance-for-parents', '/life-insurance-for-mums', '/life-insurance-for-dads',
+    '/life-insurance-when-pregnant', '/life-insurance-after-divorce'];
+  const LOCAL = Object.keys(PAGES).filter((p) => /^\/life-insurance-(altrincham|cheshire-east|knutsford|macclesfield|manchester|salford|stockport|wilmslow)$/.test(p));
+  const txt = [
+    '# TopQuote',
+    '',
+    `> ${meta(home).desc}`,
+    '',
+    `${reg} ${co} Phone: ${tel}.`,
+    '',
+    '## Cover we arrange',
+    ...SERVICES.map(page),
+    '',
+    '## Get a quote or talk to us',
+    page('/get-a-quote'), page('/contact'), page('/find-us'),
+    ...LOCAL.map(page),
+    '',
+    '## About TopQuote',
+    item('/', home), page('/about'), page('/consumer-duty'), page('/reconnect'), page('/careers'),
+    '',
+    '## Guides',
+    ...guides.sort(newest).map((g) => g.line),
+    '',
+    '## Optional',
+    page('/blog'),
+    ...other.sort(newest).map((g) => g.line),
+    page('/cookie-policy'),
+    '',
+  ].join('\n');
+  fs.writeFileSync(path.join(ROOT, 'llms.txt'), txt);
+  const banned = txt.split('\n').filter((l) => /\bindependent\b|whole of (the )?market|(?<!tax-)\bfree\b|income replacement/i.test(l));
+  if (banned.length) console.warn(`llms.txt: ${banned.length} line(s) use a word on the TopQuote banned list (wording comes from the live page, check it):\n  ` + banned.join('\n  '));
+  console.log(`llms.txt: ${SERVICES.length} services, ${guides.length} guides, ${other.length} other articles`);
+}
+
 // canonical tags: tell Google the clean URL is the official one for each file
 let tagged = 0;
 const canon = Object.entries(PAGES).map(([clean, file]) => [file, clean])
