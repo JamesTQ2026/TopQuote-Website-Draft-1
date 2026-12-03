@@ -27,3 +27,7 @@ income-protection-for-the-self-employed-uk-a-complete-guide                     
 term-vs-decreasing-term-life-insurance-which-is-right-for-you                                   # 2026-03-24  Level Term vs Decreasing Term Life Insurance: Which Is Right for You?
 life-insurance-with-pre-existing-medical-conditions-uk                                          # 2026-03-24  Life Insurance with Pre-Existing Medical Conditions UK
 average-life-insurance-cost-uk-2026-what-youll-actually-pay                                     # 2026-03-24  Average Life Insurance Cost UK 2026: What You'll Actually Pay
+term-life-insurance-explained                                                                   # held 2026-12-03  Term Life Insurance Explained (guide-page format; waits for the guide pages, James)
+how-life-insurance-pays-for-a-funeral                                                           # held 2026-12-03  How Life Insurance Pays for a Funeral (guide-page format; waits for the guide pages, James)
+income-protection-deferred-periods                                                              # held 2026-12-03  Income Protection Deferred Periods (guide-page format; waits for the guide pages, James)
+life-insurance-and-bmi                                                                          # held 2026-12-03  Life Insurance and BMI (guide-page format; waits for the guide pages, James)
