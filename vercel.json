@@ -21,146 +21,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it.html{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/can-you-have-two-life-insurance-policies-in-the-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/can-you-have-two-life-insurance-policies-in-the-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -181,106 +41,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk.html{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know.html{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-life-insurance-for-over-50s-what-are-your-options-in-the-uk{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -297,26 +57,6 @@
   },
   {
    "source": "/blog/life-insurance-for-over-50s-what-are-your-options-in-the-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
    "destination": "/blog",
    "statusCode": 302
   },
@@ -361,66 +101,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
-   "destination": "/blog-claiming",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk.html{/}?",
-   "destination": "/blog-claiming",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
-   "destination": "/blog-claiming",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
-   "destination": "/blog-claiming",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-relevant-life-insurance-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-relevant-life-insurance-uk.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/relevant-life-insurance-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/relevant-life-insurance-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-life-insurance-over-50s-uk{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -441,46 +121,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-how-much-life-insurance-do-i-need-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-much-life-insurance-do-i-need-uk.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/how-much-life-insurance-do-i-need-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/how-much-life-insurance-do-i-need-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-critical-illness-cover-mental-health-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-critical-illness-cover-mental-health-uk.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/critical-illness-cover-mental-health-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/critical-illness-cover-mental-health-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-income-protection-vs-life-insurance-whats-the-difference{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -497,26 +137,6 @@
   },
   {
    "source": "/blog/income-protection-vs-life-insurance-whats-the-difference{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-level-term-life-insurance-uk-what-it-is-and-how-it-works{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-level-term-life-insurance-uk-what-it-is-and-how-it-works.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/level-term-life-insurance-uk-what-it-is-and-how-it-works{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/level-term-life-insurance-uk-what-it-is-and-how-it-works{/}?",
    "destination": "/blog",
    "statusCode": 302
   },
@@ -857,6 +477,446 @@
   },
   {
    "source": "/blog/average-life-insurance-cost-uk-2026-what-youll-actually-pay{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/can-you-have-two-life-insurance-policies-in-the-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/can-you-have-two-life-insurance-policies-in-the-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-critical-illness-cover-mental-health-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-critical-illness-cover-mental-health-uk.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/critical-illness-cover-mental-health-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/critical-illness-cover-mental-health-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
+   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk.html{/}?",
+   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
+   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
+   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-life-insurance-pays-for-a-funeral{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-life-insurance-pays-for-a-funeral.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/how-life-insurance-pays-for-a-funeral{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/how-life-insurance-pays-for-a-funeral{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
+   "destination": "/blog-claiming",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk.html{/}?",
+   "destination": "/blog-claiming",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
+   "destination": "/blog-claiming",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
+   "destination": "/blog-claiming",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-much-life-insurance-do-i-need-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-much-life-insurance-do-i-need-uk.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/how-much-life-insurance-do-i-need-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/how-much-life-insurance-do-i-need-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-income-protection-deferred-periods{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-income-protection-deferred-periods.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/income-protection-deferred-periods{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/income-protection-deferred-periods{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-level-term-life-insurance-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-level-term-life-insurance-uk-what-it-is-and-how-it-works.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/level-term-life-insurance-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/level-term-life-insurance-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-and-bmi{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-and-bmi.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-and-bmi{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-and-bmi{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
+   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know.html{/}?",
+   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
+   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
+   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-relevant-life-insurance-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-relevant-life-insurance-uk.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/relevant-life-insurance-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/relevant-life-insurance-uk{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/life-insurance",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it.html{/}?",
+   "destination": "/life-insurance",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/life-insurance",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/life-insurance",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
    "destination": "/blog",
    "statusCode": 302
   },
@@ -3066,6 +3126,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/term-life-insurance-explained{/}?",
+   "destination": "/blog-term-life-insurance-explained",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/term-life-insurance-explained{/}?",
+   "destination": "/blog-term-life-insurance-explained",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/the-close-connection-between-your-mental-and-physical-wellbeing{/}?",
    "destination": "/blog-the-close-connection-between-your-mental-and-physical-wellbeing",
    "statusCode": 301
@@ -4548,6 +4618,11 @@
   {
    "source": "/sum-assured{/}?",
    "destination": "/blog-sum-assured",
+   "statusCode": 301
+  },
+  {
+   "source": "/term-life-insurance-explained{/}?",
+   "destination": "/blog-term-life-insurance-explained",
    "statusCode": 301
   },
   {

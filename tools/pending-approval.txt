@@ -4,31 +4,12 @@
 # Format: slug   # date  title
 
 over-50s-life-insurance                                                                         # 2026-06-25  Over 50s Life Insurance Explained
-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover                                    # 2026-05-23  Life Insurance for Stay-at-Home Parents UK: Do You Need Cover?
-life-insurance-after-a-heart-attack-uk-can-you-get-cover                                        # 2026-05-22  Life Insurance After a Heart Attack UK: Can You Get Cover?
-waiver-of-premium-what-it-is-and-whether-you-need-it                                            # 2026-05-21  Waiver of Premium: What It Is and Whether You Need It
-life-insurance-for-first-time-buyers-uk-what-you-need-to-know                                   # 2026-05-20  Life Insurance for First-Time Buyers UK: What You Need to Know
-can-you-have-two-life-insurance-policies-in-the-uk                                              # 2026-05-19  Can You Have Two Life Insurance Policies in the UK?
-joint-life-insurance-vs-two-single-policies-which-is-better                                     # 2026-05-15  Joint Life Insurance vs Two Single Policies: Which Is Better?
-shareholder-protection-insurance-uk-keeping-control-of-your-business                            # 2026-05-14  Shareholder Protection Insurance UK: Keeping Control of Your Business
 life-insurance-and-mental-health-uk-can-you-still-get-cover                                     # 2026-05-14  Life Insurance and Mental Health UK: Can You Still Get Cover?
-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment                        # 2026-05-13  Life Insurance for Cancer Survivors UK: Can You Get Cover After Treatment?
-how-are-life-insurance-premiums-calculated-in-the-uk                                            # 2026-05-12  How Are Life Insurance Premiums Calculated in the UK?
-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know                           # 2026-05-11  Life Insurance for High-Risk Occupations: What UK Workers Need to Know
-life-insurance-and-diabetes-uk-can-you-get-cover                                                # 2026-05-08  Life Insurance and Diabetes UK: Can You Get Cover?
-key-person-insurance-uk-what-it-is-and-why-businesses-need-it                                   # 2026-05-07  Key Person Insurance UK: What It Is and Why Businesses Need It
 life-insurance-for-over-50s-what-are-your-options-in-the-uk                                     # 2026-05-06  Life Insurance for Over 50s: What Are Your Options in the UK?
-family-income-benefit-uk-what-it-is-and-how-it-works                                            # 2026-04-27  Family Income Benefit UK: What It Is and How It Works
 death-in-service-vs-life-insurance-do-you-need-both                                             # 2026-04-27  Death in Service vs Life Insurance: Do You Need Both?
 relevant-life-insurance-a-tax-efficient-option-for-company-directors                            # 2026-04-27  Relevant Life Insurance: A Tax-Efficient Option for Company Directors
-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk                                  # 2026-04-24  How Long Does a Life Insurance Claim Take to Pay Out in the UK?
-writing-life-insurance-in-trust-uk-tax-rules-explained                                          # 2026-04-13  Writing Life Insurance in Trust: UK Tax Rules Explained
-relevant-life-insurance-uk                                                                      # 2026-04-10  Relevant Life Insurance for Company Directors Explained
 life-insurance-over-50s-uk                                                                      # 2026-04-09  Life Insurance for Over 50s: What Are Your Options in the UK?
-how-much-life-insurance-do-i-need-uk                                                            # 2026-04-09  How Much Life Insurance Do I Need in the UK?
-critical-illness-cover-mental-health-uk                                                         # 2026-04-07  Does Critical Illness Cover Pay Out for Mental Health Conditions?
 income-protection-vs-life-insurance-whats-the-difference                                        # 2026-04-07  Income Protection vs Life Insurance: What’s the Difference?
-level-term-life-insurance-uk-what-it-is-and-how-it-works                                        # 2026-03-27  Level Term Life Insurance UK: What It Is and How It Works
 critical-illness-cover-worth-it                                                                 # 2026-03-27  Critical Illness Cover Worth It? Understanding How the Policy Works
 income-protection-insurance-for-self-employed-uk-how-it-works                                   # 2026-03-27  Income Protection Insurance for Self Employed UK: How It Works
 life-insurance-after-divorce-in-the-uk-what-happens-to-existing-policies                        # 2026-03-27  Life Insurance After Divorce in the UK: What Happens to Existing Policies
