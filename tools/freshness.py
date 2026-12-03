@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Visible 'Last updated' dates, kept in step with the sitemap.
 
-  core pages  tools/page-dates.json -> "Last updated 9 November 2026" at the end
-              of the page's breadcrumb row
+  core pages  no visible label (removed 3 Dec 2026); tools/page-dates.json is
+              still used for the sitemap <lastmod> and schema dateModified
   posts       blog-data/manifest.json 'updated' (else the publish date) -> a
               "Last updated ..." label in the post banner, next to the publish
               date (the publish-date label is hidden by CSS when the two match)
@@ -39,25 +39,19 @@ PAGES['/'] = 'Home Page.dc.html'
 
 dates = {k: v for k, v in json.load(io.open('tools/page-dates.json', encoding='utf-8')).items() if not k.startswith('_')}
 
-# ---- core pages: label at the end of the breadcrumb row -----------------------
+# ---- core pages: NO visible label (James, 3 Dec 2026: "what is the point?") -----
+# tools/page-dates.json still feeds the sitemap <lastmod> and schema dateModified;
+# any old "Last updated" label left in a core page's breadcrumb row is removed.
 UPD_RX = re.compile(r'<span class="tq-updated"[^>]*>[^<]*</span>')
 core = 0
-for path, iso in dates.items():
+for path in dates:
     f = PAGES.get(path)
     if not f or not os.path.exists(f):
         continue
     s = rd(f)
-    label = ('<span class="tq-updated" style="margin-left:auto;color:#8A94A6;font-weight:600;">'
-             'Last updated %s</span>' % long_date(iso))
     if UPD_RX.search(s):
-        s = UPD_RX.sub(label, s, count=1)
-    else:
-        m = re.search(r'(<nav aria-label="Breadcrumb"[^>]*>[\s\S]*?)(</nav>)', s)
-        if not m:
-            continue           # no breadcrumb (home, quote form, policy pages carry their own date)
-        s = s[:m.end(1)] + label + s[m.end(1):]
-    wr(f, s)
-    core += 1
+        wr(f, UPD_RX.sub('', s))
+        core += 1
 
 # ---- posts: label in the banner ------------------------------------------------
 manifest = json.load(io.open('blog-data/manifest.json', encoding='utf-8'))
