@@ -27,13 +27,12 @@ def crumbs(s):
     if i == -1:
         return None
     start = s.rfind('<', 0, s.rfind('<a', 0, i))
-    j = -1
-    for close in ('</nav>', '</div>'):
-        j = s.find(close, i)
-        if j != -1:
-            break
-    if j == -1:
+    # the trail ends at whichever closes first: a later </nav> (e.g. the Related guides box
+    # under the article) must not pull the whole article into the breadcrumb
+    ends = [k for k in (s.find(close, i) for close in ('</nav>', '</div>')) if k != -1]
+    if not ends:
         return None
+    j = min(ends)
     seg = s[start:j]
     if not CRUMB_SEP.search(seg):
         return None

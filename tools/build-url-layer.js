@@ -194,7 +194,12 @@ for (const s of pending) if (!blogSlugs.includes(s)) throw new Error('pending-ap
 // writing a post ahead of time cannot put it live early. The date the post displays is the
 // only thing that decides this. Blog.dc.html gates its cards on the same test, in the browser.
 const MONTH = 'January February March April May June July August September October November December'.split(' ');
-const todayMs = (() => { const d = new Date(); return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); })();
+// TQ_TODAY=YYYY-MM-DD builds the site as it will look on that day (testing a release, or the
+// Openwork review copy, which shows approved posts ahead of their date). Never set on the live build.
+const todayMs = process.env.TQ_TODAY
+  ? Date.parse(process.env.TQ_TODAY + 'T00:00:00Z')
+  : (() => { const d = new Date(); return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); })();
+if (process.env.TQ_TODAY && isNaN(todayMs)) throw new Error('TQ_TODAY must be YYYY-MM-DD');
 const scheduled = new Set();
 for (const slug of blogSlugs) {
   if (pending.has(slug)) continue;
@@ -584,7 +589,9 @@ ${items}
   const list = (picks, minW) =>
     `<ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(${minW}px,1fr));gap:14px;">\n` +
     picks.map((t) => `<li><a href="/blog-${t}" style="display:block;height:100%;box-sizing:border-box;background:#fff;border:1px solid #DCE1EC;border-radius:12px;padding:18px 20px;text-decoration:none;color:#173B33;font-weight:700;font-size:16px;line-height:1.4;">${esc(info[t].title)}<span style="display:block;margin-top:8px;color:#159a9b;font-size:13.5px;font-weight:700;">Read the guide &rsaquo;</span></a></li>`).join('\n') + `\n</ul>`;
-  const RE = /[ \t]*<!-- RELATED:START[\s\S]*?<!-- RELATED:END -->\n/;
+  // \r? : a Windows checkout (core.autocrlf) turns the block's line ends into CRLF; without it the old
+  // block is not found and a second copy gets added on every local run
+  const RE = /[ \t]*<!-- RELATED:START[\s\S]*?<!-- RELATED:END -->\r?\n/g;
   const save = (file, before, after) => { if (after !== before) { fs.writeFileSync(file, after); return 1; } return 0; };
   let postsWith = 0, changed = 0;
   for (const slug of blogSlugs) {
