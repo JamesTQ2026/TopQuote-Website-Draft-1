@@ -481,6 +481,86 @@
    "statusCode": 302
   },
   {
+   "source": "/blog-term-life-insurance-explained{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-term-life-insurance-explained.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/term-life-insurance-explained{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/term-life-insurance-explained{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-life-insurance-pays-for-a-funeral{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-how-life-insurance-pays-for-a-funeral.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/how-life-insurance-pays-for-a-funeral{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/how-life-insurance-pays-for-a-funeral{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-income-protection-deferred-periods{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-income-protection-deferred-periods.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/income-protection-deferred-periods{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/income-protection-deferred-periods{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-and-bmi{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-and-bmi.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-and-bmi{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-and-bmi{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
    "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -561,26 +641,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-how-life-insurance-pays-for-a-funeral{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-life-insurance-pays-for-a-funeral.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/how-life-insurance-pays-for-a-funeral{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/how-life-insurance-pays-for-a-funeral{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
    "destination": "/blog-claiming",
    "statusCode": 302
@@ -617,26 +677,6 @@
   },
   {
    "source": "/blog/how-much-life-insurance-do-i-need-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-income-protection-deferred-periods{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-income-protection-deferred-periods.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/income-protection-deferred-periods{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/income-protection-deferred-periods{/}?",
    "destination": "/blog",
    "statusCode": 302
   },
@@ -721,26 +761,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-life-insurance-and-bmi{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-and-bmi.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-and-bmi{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-and-bmi{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -818,26 +838,6 @@
   {
    "source": "/blog/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
    "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
-   "destination": "/blog",
    "statusCode": 302
   },
   {
@@ -2786,6 +2786,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
+   "destination": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
+   "destination": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/life-insurance-myths-debunked{/}?",
    "destination": "/blog-life-insurance-myths-debunked",
    "statusCode": 301
@@ -3123,16 +3133,6 @@
   {
    "source": "/blog/sum-assured{/}?",
    "destination": "/blog-sum-assured",
-   "statusCode": 301
-  },
-  {
-   "source": "/blog/:cat/term-life-insurance-explained{/}?",
-   "destination": "/blog-term-life-insurance-explained",
-   "statusCode": 301
-  },
-  {
-   "source": "/blog/term-life-insurance-explained{/}?",
-   "destination": "/blog-term-life-insurance-explained",
    "statusCode": 301
   },
   {
@@ -4476,6 +4476,11 @@
    "statusCode": 301
   },
   {
+   "source": "/life-insurance-for-stay-at-home-parents-uk-do-you-need-cover{/}?",
+   "destination": "/blog-life-insurance-for-stay-at-home-parents-uk-do-you-need-cover",
+   "statusCode": 301
+  },
+  {
    "source": "/life-insurance-myths-debunked{/}?",
    "destination": "/blog-life-insurance-myths-debunked",
    "statusCode": 301
@@ -4618,11 +4623,6 @@
   {
    "source": "/sum-assured{/}?",
    "destination": "/blog-sum-assured",
-   "statusCode": 301
-  },
-  {
-   "source": "/term-life-insurance-explained{/}?",
-   "destination": "/blog-term-life-insurance-explained",
    "statusCode": 301
   },
   {
