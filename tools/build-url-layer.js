@@ -194,19 +194,20 @@ for (const s of pending) if (!blogSlugs.includes(s)) throw new Error('pending-ap
 // writing a post ahead of time cannot put it live early. The date the post displays is the
 // only thing that decides this. Blog.dc.html gates its cards on the same test, in the browser.
 const MONTH = 'January February March April May June July August September October November December'.split(' ');
-// TQ_TODAY=YYYY-MM-DD builds the site as it will look on that day (testing a release, or the
-// Openwork review copy, which shows approved posts ahead of their date). Never set on the live build.
-const todayMs = process.env.TQ_TODAY
-  ? Date.parse(process.env.TQ_TODAY + 'T00:00:00Z')
-  : (() => { const d = new Date(); return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); })();
-if (process.env.TQ_TODAY && isNaN(todayMs)) throw new Error('TQ_TODAY must be YYYY-MM-DD');
+// A post goes live at 7am UK time on its date (James, 3 Dec 2026: every post at the same time of day);
+// .github/workflows/daily-release.yml runs just after 7am. TQ_TODAY=YYYY-MM-DD builds the site as it
+// will look at midday that day (testing a release). Never set on a real build.
+const nowMs = process.env.TQ_TODAY ? Date.parse(process.env.TQ_TODAY + 'T12:00:00Z') : Date.now();
+if (isNaN(nowMs)) throw new Error('TQ_TODAY must be YYYY-MM-DD');
+const ukHour = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: 'numeric', hourCycle: 'h23' });
+const releaseMs = (y, mo, d) => { const g = Date.UTC(y, mo, d, 7); return g - (Number(ukHour.format(new Date(g))) - 7) * 3600e3; };
 const scheduled = new Set();
 for (const slug of blogSlugs) {
   if (pending.has(slug)) continue;
   const m = fs.readFileSync(path.join(ROOT, `blog-${slug}.html`), 'utf8')
     .match(/data-lucide="calendar"[^>]*><\/i>\s*(\d{1,2}) ([A-Z][a-z]+) (\d{4})/);
   if (!m || MONTH.indexOf(m[2]) < 0) continue;
-  if (Date.UTC(+m[3], MONTH.indexOf(m[2]), +m[1]) > todayMs) scheduled.add(slug);
+  if (releaseMs(+m[3], MONTH.indexOf(m[2]), +m[1]) > nowMs) scheduled.add(slug);
 }
 
 // the two reasons a post is not served, treated identically from here on

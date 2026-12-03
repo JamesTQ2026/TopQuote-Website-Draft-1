@@ -881,26 +881,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-term-life-insurance-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-term-life-insurance-explained.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/term-life-insurance-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/term-life-insurance-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
    "destination": "/life-insurance",
    "statusCode": 302
@@ -3196,6 +3176,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/term-life-insurance-explained{/}?",
+   "destination": "/blog-term-life-insurance-explained",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/term-life-insurance-explained{/}?",
+   "destination": "/blog-term-life-insurance-explained",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/the-close-connection-between-your-mental-and-physical-wellbeing{/}?",
    "destination": "/blog-the-close-connection-between-your-mental-and-physical-wellbeing",
    "statusCode": 301
@@ -4658,6 +4648,11 @@
   {
    "source": "/sum-assured{/}?",
    "destination": "/blog-sum-assured",
+   "statusCode": 301
+  },
+  {
+   "source": "/term-life-insurance-explained{/}?",
+   "destination": "/blog-term-life-insurance-explained",
    "statusCode": 301
   },
   {
