@@ -741,26 +741,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -2706,6 +2686,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
+   "destination": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
+   "destination": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/life-insurance-after-cancer{/}?",
    "destination": "/blog-life-insurance-after-cancer",
    "statusCode": 301
@@ -4443,6 +4433,11 @@
   {
    "source": "/lets-talk-tips-for-discussing-life-insurance-with-your-spouse{/}?",
    "destination": "/blog-lets-talk-tips-for-discussing-life-insurance-with-your-spouse",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-after-a-heart-attack-uk-can-you-get-cover{/}?",
+   "destination": "/blog-life-insurance-after-a-heart-attack-uk-can-you-get-cover",
    "statusCode": 301
   },
   {
