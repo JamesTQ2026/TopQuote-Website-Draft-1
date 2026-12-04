@@ -212,7 +212,13 @@ for (const slug of blogSlugs) {
 
 // the two reasons a post is not served, treated identically from here on
 const held = new Set([...pending, ...scheduled]);
-const liveSlugs = blogSlugs.filter((s) => !held.has(s));
+// Posts taken down because a newer, longer Openwork-approved guide covers the same search
+// (27 Nov 2026, James: "take the worse versions down so there is no more competition").
+// The file stays in the repo; every address of the old post 301s to the guide that replaced it.
+const MERGED = {
+  'family-life-insurance-2': '/blog-family-life-insurance',
+};
+const liveSlugs = blogSlugs.filter((s) => !held.has(s) && !(s in MERGED));
 
 const redirects = [];
 const rewrites = [];
@@ -238,6 +244,13 @@ for (const slug of held) {
   for (const src of [`/blog-${slug}`, `/blog-${slug}.html`, `/blog/:cat/${slug}`, `/blog/${slug}`]) {
     redirects.push({ source: slashOpt(src), destination: to, statusCode: 302 });
   }
+}
+
+// 0b. posts taken down in favour of a better guide (MERGED): permanent redirect
+for (const [slug, to] of Object.entries(MERGED)) {
+  const post = to.match(/^\/blog-(.+)$/);
+  if (!post || !liveSlugs.includes(post[1])) throw new Error(`MERGED ${slug} points at a missing or unapproved post: ${to}`);
+  for (const src of [`/blog-${slug}`, `/blog-${slug}.html`, `/blog/:cat/${slug}`, `/blog/${slug}`]) r301(src, to);
 }
 
 // 1. old WP pages that moved, then older-generation URLs

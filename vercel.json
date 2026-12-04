@@ -901,6 +901,26 @@
    "statusCode": 302
   },
   {
+   "source": "/blog-family-life-insurance-2{/}?",
+   "destination": "/blog-family-life-insurance",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-family-life-insurance-2.html{/}?",
+   "destination": "/blog-family-life-insurance",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/:cat/family-life-insurance-2{/}?",
+   "destination": "/blog-family-life-insurance",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/family-life-insurance-2{/}?",
+   "destination": "/blog-family-life-insurance",
+   "statusCode": 301
+  },
+  {
    "source": "/home{/}?",
    "destination": "/",
    "statusCode": 301
@@ -2263,16 +2283,6 @@
   {
    "source": "/blog/family-life-insurance{/}?",
    "destination": "/blog-family-life-insurance",
-   "statusCode": 301
-  },
-  {
-   "source": "/blog/:cat/family-life-insurance-2{/}?",
-   "destination": "/blog-family-life-insurance-2",
-   "statusCode": 301
-  },
-  {
-   "source": "/blog/family-life-insurance-2{/}?",
-   "destination": "/blog-family-life-insurance-2",
    "statusCode": 301
   },
   {
@@ -4233,11 +4243,6 @@
   {
    "source": "/essential-questions-to-ask-your-life-insurance-broker{/}?",
    "destination": "/blog-essential-questions-to-ask-your-life-insurance-broker",
-   "statusCode": 301
-  },
-  {
-   "source": "/family-life-insurance-2{/}?",
-   "destination": "/blog-family-life-insurance-2",
    "statusCode": 301
   },
   {
