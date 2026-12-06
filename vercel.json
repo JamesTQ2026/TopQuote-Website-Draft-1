@@ -861,26 +861,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it.html{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -3386,6 +3366,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/we-love-mcr-2017{/}?",
    "destination": "/blog-we-love-mcr-2017",
    "statusCode": 301
@@ -4743,6 +4733,11 @@
   {
    "source": "/using-life-insurance-for-inheritance-tax-planning-uk{/}?",
    "destination": "/blog-using-life-insurance-for-inheritance-tax-planning-uk",
+   "statusCode": 301
+  },
+  {
+   "source": "/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it",
    "statusCode": 301
   },
   {
