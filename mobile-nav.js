@@ -67,15 +67,18 @@
     '  #mcallBtn{display:flex !important;}',
     '  header .tq-hdr-cta a[href="/get-a-quote"]{margin-right:92px !important;}',
     '}',
+    /* (not inside <x-dc>, the server copy shown until React has drawn the page: React writes
+       these styles as "display: grid", which these never matched, so the server copy must not
+       match them either or it would change layout when React takes over) */
     /* 3-4 column grids -> 2 columns on tablet */
     '@media (max-width:900px){',
-    '  [style*="grid-template-columns:repeat(3"],[style*="grid-template-columns:repeat(4"]{grid-template-columns:repeat(2,1fr) !important;}',
+    '  :not(x-dc *)[style*="grid-template-columns:repeat(3"],:not(x-dc *)[style*="grid-template-columns:repeat(4"]{grid-template-columns:repeat(2,1fr) !important;}',
     '}',
     /* everything single column on phones + tame fixed-width scenes */
     '@media (max-width:640px){',
-    '  [style*="display:grid"]{grid-template-columns:1fr !important;}',
-    '  [style*="width:440px"],[style*="width:420px"],[style*="width:384px"],[style*="width:380px"]{max-width:92vw !important;}',
-    '  [style*="padding:100px"],[style*="padding:90px"]{padding-left:20px !important;padding-right:20px !important;}',
+    '  :not(x-dc *)[style*="display:grid"]{grid-template-columns:1fr !important;}',
+    '  :not(x-dc *)[style*="width:440px"],:not(x-dc *)[style*="width:420px"],:not(x-dc *)[style*="width:384px"],:not(x-dc *)[style*="width:380px"]{max-width:92vw !important;}',
+    '  :not(x-dc *)[style*="padding:100px"],:not(x-dc *)[style*="padding:90px"]{padding-left:20px !important;padding-right:20px !important;}',
     '}',
     '#mnavBtn{position:fixed;top:22px;right:20px;z-index:99991;width:46px;height:46px;border-radius:12px;border:none;background:#1EBABB;color:#fff;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);}',
     '#mcallBtn{position:fixed;top:22px;right:76px;z-index:99991;width:46px;height:46px;border-radius:12px;background:#1EBABB;color:#fff;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25);}',

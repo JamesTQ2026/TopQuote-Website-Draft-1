@@ -1754,7 +1754,7 @@ html body .tq-sr, html body .sc-host .tq-sr { position: absolute !important; wid
 @media (max-width: 700px) {
   .sc-host :has(> #galColA) { display: flex !important; flex-direction: column !important; gap: 22px !important; margin-top: 30px !important; }
   .sc-host #galColA, .sc-host #galColB { display: contents !important; }
-  #galColA > :nth-child(1) { order: 1; } #galColA > :nth-child(2) { order: 3; } #galColA > :nth-child(3) { order: 5; } #galColA > :nth-child(4) { order: 7; } #galColA > :nth-child(5) { order: 9; }
+  #galColA > :nth-child(1) { order: 1; } #galColA > :nth-child(2) { order: 3; } #galColA > :nth-child(3) { order: 5; } #galColA > :nth-child(4) { order: 7; } #galColA > :nth-child(5) { order: 9; }
   #galColB > :nth-child(1) { order: 2; } #galColB > :nth-child(2) { order: 4; } #galColB > :nth-child(3) { order: 6; } #galColB > :nth-child(4) { order: 8; } #galColB > :nth-child(5) { order: 10; }
   .sc-host #testiContent [role="img"][aria-label*="Trustpilot"] { justify-content: flex-start !important; }
   /* the round "Get A Quote" bubble (152px circle + small satellite) is removed on phones */
@@ -1840,3 +1840,19 @@ html .tq-ff-logo i { width: 8px; height: 8px; border-radius: 50%; background: #F
     flex-direction: row !important;
   }
 }
+
+/* ----------------------------------------------------------------------------
+   86. The page as the server sends it (inside <x-dc>) now stays on screen while
+   the page script loads, instead of a blank screen (support.js swaps in React's
+   identical copy when it is ready). The mobile menu script's header rules only
+   arrive once that script has run, so they are repeated here for the server
+   copy: the very first paint on a phone already has the phone header.
+   ---------------------------------------------------------------------------- */
+@media (max-width: 980px) {
+  x-dc header nav { display: none !important; }
+  x-dc header .tq-hdr-cta a[href="/get-a-quote"] { margin-right: 92px !important; }
+}
+/* The homepage hero rests at the 1.8% zoom its scroll effect gives it at the top of the
+   page (Home Page logic, update()); the server copy starts there too, so it does not
+   change size when the page script takes over. (Phones: the effect is off, rule 6.) */
+x-dc #heroPanel { transform: scale(1.018); }
