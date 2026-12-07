@@ -1787,10 +1787,92 @@
       setTimeout(icons, 0);
     }
   }
+  // TopQuote "lite" start: on a page whose <x-dc> markup is already plain HTML, React would only
+  // redraw an identical copy of the page and swap it in. On a phone that redraw was most of the
+  // main-thread time, and removing the server copy made Chrome lose (or re-time) the page's
+  // Largest Contentful Paint. So React is not loaded at all here: the server copy stays as the
+  // page, gets the same CSS React's runtime adds, and the page's logic class runs against it at
+  // the same points React would have called it (componentDidMount once the page is ready, then
+  // componentDidUpdate after load, as the runtime's template refresh used to trigger).
+  // Anything unexpected (props, a logic class that needs React) falls back to the React start.
+  function tqLiteBoot() {
+    const dc = document.querySelector("x-dc");
+    const scriptEl = document.querySelector("script[data-dc-script]");
+    if (!dc || (scriptEl && scriptEl.hasAttribute("data-props"))) return false;
+    const src = scriptEl ? scriptEl.textContent || "" : "";
+    let Logic = StreamableLogic;
+    if (src.trim()) {
+      if (/\bReact\b/.test(src)) return false;
+      //! nosemgrep: eval-and-function-constructor
+      const Cls = new Function(
+        "DCLogic",
+        "StreamableLogic",
+        "React",
+        src + '\n;return (typeof Component!=="undefined"&&Component)||undefined;'
+      )(StreamableLogic, StreamableLogic, void 0);
+      if (typeof Cls !== "function") return false;
+      Logic = Cls;
+    }
+    const logic = new Logic({});
+    // React writes every inline style back through element.style (cssToObj, then one property
+    // at a time), so the style="" attributes it leaves read "display: flex; gap: 8px;". Some
+    // CSS rules match on those attribute strings, so the server copy's styles are rewritten the
+    // same way, keeping every rule matching exactly as it did on React's copy.
+    dc.querySelectorAll("[style]").forEach((el) => {
+      if (el.closest("helmet")) return;
+      const o = cssToObj(el.getAttribute("style") || "");
+      el.removeAttribute("style");
+      for (const k in o) {
+        const v = ("" + o[k]).trim();
+        if (k.startsWith("--")) el.style.setProperty(k, v);
+        else el.style[k === "float" ? "cssFloat" : k] = v;
+      }
+      if (el.getAttribute("style") === "") el.removeAttribute("style");
+    });
+    // what boot() and init() add for React's copy, aimed at the server copy instead
+    const baseCss = document.createElement("style");
+    baseCss.textContent = BASE_CSS;
+    document.head.prepend(baseCss);
+    const fullCss = document.createElement("style");
+    fullCss.textContent = "html,body{height:100%;margin:0}x-dc.sc-host{display:block;height:100%}";
+    document.head.appendChild(fullCss);
+    dc.setAttribute("data-sc-name", rootNameForDocument(document, location));
+    window.DCLogic = window.StreamableLogic = StreamableLogic;
+    // icons in the server copy (window.__safeIcons comes from services-menu.js, a later deferred script)
+    const icons = () => { try { if (window.__safeIcons) window.__safeIcons(); } catch {} };
+    let mounted = false;
+    const mount = () => {
+      if (mounted) return;
+      mounted = true;
+      icons();
+      try { logic.componentDidMount(); } catch (e) { console.error(e); }
+    };
+    const update = () => {
+      mount();
+      try { logic.componentDidUpdate({}); } catch (e) { console.error(e); }
+    };
+    // the first frame is painted before the logic's set-up work runs; a hidden tab (no frames)
+    // goes on the timer instead
+    const ready = () => {
+      requestAnimationFrame(() => setTimeout(mount, 0));
+      setTimeout(mount, 300);
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ready);
+    else ready();
+    if (document.readyState === "complete") setTimeout(update, 400);
+    else window.addEventListener("load", () => setTimeout(update, 0));
+    return true;
+  }
   tqKeepStatic = tqStaticMarkup();
-  if (!tqKeepStatic) hideRawTemplate();
-  loadReactUmd().then(init).catch((err) => {
-    console.error("[dc] failed to load React or boot:", err);
-    throw err;
-  });
+  let tqLite = false;
+  if (tqKeepStatic) {
+    try { tqLite = tqLiteBoot(); } catch (e) { console.error("[dc] lite start failed, using React:", e); tqLite = false; }
+  }
+  if (!tqLite) {
+    if (!tqKeepStatic) hideRawTemplate();
+    loadReactUmd().then(init).catch((err) => {
+      console.error("[dc] failed to load React or boot:", err);
+      throw err;
+    });
+  }
 })();
