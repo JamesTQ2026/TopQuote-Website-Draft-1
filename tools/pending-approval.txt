@@ -4,7 +4,6 @@
 # Format: slug   # date  title
 
 over-50s-life-insurance                                                                         # 2026-06-25  Over 50s Life Insurance Explained
-life-insurance-and-mental-health-uk-can-you-still-get-cover                                     # 2026-05-14  Life Insurance and Mental Health UK: Can You Still Get Cover?
 life-insurance-for-over-50s-what-are-your-options-in-the-uk                                     # 2026-05-06  Life Insurance for Over 50s: What Are Your Options in the UK?
 death-in-service-vs-life-insurance-do-you-need-both                                             # 2026-04-27  Death in Service vs Life Insurance: Do You Need Both?
 relevant-life-insurance-a-tax-efficient-option-for-company-directors                            # 2026-04-27  Relevant Life Insurance: A Tax-Efficient Option for Company Directors

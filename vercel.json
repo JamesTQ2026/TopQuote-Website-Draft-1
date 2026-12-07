@@ -21,26 +21,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-and-mental-health-uk-can-you-still-get-cover.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-life-insurance-for-over-50s-what-are-your-options-in-the-uk{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -761,6 +741,26 @@
    "statusCode": 302
   },
   {
+   "source": "/blog-life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-and-mental-health-uk-can-you-still-get-cover.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
    "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -777,26 +777,6 @@
   },
   {
    "source": "/blog/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
    "destination": "/blog",
    "statusCode": 302
   },
@@ -858,26 +838,6 @@
   {
    "source": "/blog/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
    "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it.html{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
-   "destination": "/life-insurance",
    "statusCode": 302
   },
   {
@@ -2806,6 +2766,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
+   "destination": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
+   "destination": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/life-insurance-for-married-couples-a-uk-guide{/}?",
    "destination": "/blog-life-insurance-for-married-couples-a-uk-guide",
    "statusCode": 301
@@ -3423,6 +3393,16 @@
   {
    "source": "/blog/using-life-insurance-for-inheritance-tax-planning-uk{/}?",
    "destination": "/blog-using-life-insurance-for-inheritance-tax-planning-uk",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/:cat/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it",
    "statusCode": 301
   },
   {
@@ -4496,6 +4476,11 @@
    "statusCode": 301
   },
   {
+   "source": "/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
+   "destination": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know",
+   "statusCode": 301
+  },
+  {
    "source": "/life-insurance-for-married-couples-a-uk-guide{/}?",
    "destination": "/blog-life-insurance-for-married-couples-a-uk-guide",
    "statusCode": 301
@@ -4768,6 +4753,11 @@
   {
    "source": "/using-life-insurance-for-inheritance-tax-planning-uk{/}?",
    "destination": "/blog-using-life-insurance-for-inheritance-tax-planning-uk",
+   "statusCode": 301
+  },
+  {
+   "source": "/waiver-of-premium-what-it-is-and-whether-you-need-it{/}?",
+   "destination": "/blog-waiver-of-premium-what-it-is-and-whether-you-need-it",
    "statusCode": 301
   },
   {
