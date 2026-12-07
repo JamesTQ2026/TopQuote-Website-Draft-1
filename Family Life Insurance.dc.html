@@ -615,7 +615,7 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  componentDidMount(){ document.title = 'Family Life Insurance UK | Compare Quotes | TopQuote'; this.initScrollTop(); this.renderIcons(); this.initReveals(); this.initFaq(); this.initMute(); this.initCounters(); this.initBars(); }
+  componentDidMount(){ this.initScrollTop(); this.renderIcons(); this.initReveals(); this.initFaq(); this.initMute(); this.initCounters(); this.initBars(); }
   initBars(){
     const bind=()=>{
       const cards=document.querySelectorAll('.stat-card'); if(!cards.length)return false;
