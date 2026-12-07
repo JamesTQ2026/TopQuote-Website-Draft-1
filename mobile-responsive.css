@@ -1815,3 +1815,28 @@ html .tq-ff-logo i { width: 8px; height: 8px; border-radius: 50%; background: #F
   html .tq-ff-nav { display: none; }
   html .tq-ff-word { font-size: 18px; }
 }
+
+/* ----------------------------------------------------------------------
+   TrustScore badge on phones (Homepage, Reconnect; James 7 Dec 2026).
+   The catch-all flex rules turned the badge sideways ("Current TrustScore" |
+   4.3 | "517 reviews") and stacked the 4.3 on top of its stars. Put it back
+   as designed: label, then score beside its stars, then the review count.
+   ---------------------------------------------------------------------- */
+@media (max-width: 700px) {
+  .sc-host div.tp-score.tp-score {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    gap: 5px !important;
+    text-align: left !important;
+  }
+  .sc-host div.tp-score.tp-score > span:nth-child(2) {
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 9px !important;
+  }
+  .sc-host div.tp-score.tp-score > span:nth-child(2) > span {
+    flex-direction: row !important;
+  }
+}
