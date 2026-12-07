@@ -329,10 +329,38 @@
     document.documentElement.removeAttribute('data-feefo');
   }
 
-  function apply(choice, persist) {
+  // A returning visitor's earlier yes: the page's own look is set at once (the map, and
+  // the space the Feefo widgets fill), but the third-party scripts (Google Analytics,
+  // PostHog, Feefo) start once the page has finished loading and the browser is idle,
+  // or 6 seconds in at the latest, so on a phone they do not compete with the page while
+  // it is being drawn. They check the choice again first, in case it changed meanwhile.
+  // A yes given on this page view applies at once.
+  function afterLoad(fn) {
+    var done = false;
+    var run = function () { if (!done) { done = true; fn(); } };
+    var idle = function () {
+      if (window.requestIdleCallback) requestIdleCallback(run, { timeout: 2000 });
+      else setTimeout(run, 200);
+    };
+    if (document.readyState === 'complete') idle();
+    else window.addEventListener('load', idle);
+    setTimeout(run, 6000);
+  }
+
+  function apply(choice, persist, later) {
     if (persist) write(choice);
-    if (choice && choice.analytics) { loadGA(); loadPostHog(); } else { denyGA(); denyPostHog(); }
-    if (choice && choice.embeds) { loadFrames(); loadFeefo(); } else { holdFrames(); holdFeefo(); }
+    if (choice && choice.analytics) {
+      if (!later) { loadGA(); loadPostHog(); }
+      else afterLoad(function () { var c = read(); if (c && c.analytics) { loadGA(); loadPostHog(); } });
+    } else { denyGA(); denyPostHog(); }
+    if (choice && choice.embeds) {
+      loadFrames();
+      if (!later) loadFeefo();
+      else {
+        document.documentElement.setAttribute('data-feefo', 'on');
+        afterLoad(function () { var c = read(); if (c && c.embeds) loadFeefo(); });
+      }
+    } else { holdFrames(); holdFeefo(); }
     if (persist) close();
   }
 
@@ -498,7 +526,7 @@
 
   function start() {
     var choice = read();
-    apply(choice, false);        // nothing third-party loads until this has run
+    apply(choice, false, true);  // nothing third-party loads until this has run (see afterLoad)
     if (!choice) setTimeout(function () { banner(false); }, 400);
     settingsLink();
     // framework pages draw (and can redraw) the footer after this runs, which drops the

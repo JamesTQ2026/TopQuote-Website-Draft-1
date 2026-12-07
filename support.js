@@ -6,6 +6,105 @@
   // helmet does not add and run a second copy (that ran Analytics, Feefo, Swiper and Lucide twice).
   var TQ_PARSED_SRCS = /* @__PURE__ */ new Set();
   try { document.querySelectorAll("x-dc script[src]").forEach((s) => TQ_PARSED_SRCS.add(s.getAttribute("src"))); } catch {}
+  // TopQuote: pages whose <x-dc> markup is already plain HTML (every list prerendered, no
+  // {{ }} left) are not hidden while React loads. The browser paints the server's copy at
+  // once (the hero image becomes the early Largest Contentful Paint instead of waiting for
+  // React), React then renders an identical copy and tqSwapIn() exchanges the two before
+  // the next paint, carrying over anything the visitor typed, the scroll position, focus
+  // and video playback. Pages that still hold templates keep the original behaviour.
+  var tqKeepStatic = false;
+  var tqPendingSwap = null;
+  function tqRunPendingSwap() {
+    if (!tqPendingSwap) return;
+    const f = tqPendingSwap;
+    tqPendingSwap = null;
+    try { f(); } catch (e) { console.error(e); }
+  }
+  function tqStaticMarkup() {
+    if (document.readyState === "loading" || window.parent !== window) return false;
+    const dc = document.querySelector("x-dc");
+    if (!dc) return false;
+    const t = dc.innerHTML;
+    return t.indexOf("{{") === -1 && !/<(?:sc-|x-)|<iframe\b[^>]*\ssrc=/i.test(t);
+  }
+  function tqSwapIn(doc, dc, hostEl) {
+    let x = window.scrollX, y = window.scrollY, focusTo = null, selA = null, selB = null;
+    try {
+      ({ focusTo, selA, selB } = tqCarryOver(doc, dc, hostEl));
+    } catch (e) {
+      console.error(e);
+    }
+    hostEl.style.removeProperty("display");
+    try {
+      tqRetire(doc, dc);
+    } catch (e) {
+      dc.remove();
+    }
+    if (window.scrollX !== x || window.scrollY !== y) window.scrollTo(x, y);
+    if (focusTo) try {
+      focusTo.focus({ preventScroll: true });
+      if (selA != null) focusTo.setSelectionRange(selA, selB);
+    } catch {}
+  }
+  function tqCarryOver(doc, dc, hostEl) {
+    const pair = (sel) => {
+      const a = dc.querySelectorAll(sel), b = hostEl.querySelectorAll(sel);
+      return a.length === b.length ? [a, b] : [[], []];
+    };
+    // form fields the visitor filled in before React took over
+    const active = doc.activeElement;
+    let focusTo = null, selA = null, selB = null;
+    const [fa, fb] = pair("input,select,textarea");
+    for (let i = 0; i < fa.length; i++) {
+      const a = fa[i], b = fb[i];
+      if (a === active) {
+        focusTo = b;
+        try { selA = a.selectionStart; selB = a.selectionEnd; } catch {}
+      }
+      if (a.type === "checkbox" || a.type === "radio") {
+        if (a.checked !== a.defaultChecked) b.checked = a.checked;
+      } else if (a.tagName === "SELECT") {
+        const d = [...a.options].findIndex((o) => o.defaultSelected);
+        if (a.selectedIndex !== (d < 0 ? 0 : d)) b.selectedIndex = a.selectedIndex;
+      } else if (a.value !== a.defaultValue) b.value = a.value;
+    }
+    // images already showing are drawn in this frame, not a frame later
+    const [ia, ib] = pair("img");
+    for (let i = 0; i < ia.length; i++) if (ia[i].complete && ia[i].naturalWidth) ib[i].decoding = "sync";
+    // a playing video carries on from where it was
+    const [va, vb] = pair("video");
+    for (let i = 0; i < va.length; i++) if (va[i].currentTime > 0) try { vb[i].currentTime = va[i].currentTime; } catch {}
+    return { focusTo, selA, selB };
+  }
+  function tqRetire(doc, dc) {
+    // The server copy's own <style>/<link> elements stay (hidden) until the copies React put
+    // in <head> have loaded, so nothing is drawn unstyled for a frame; then it goes.
+    const sheets = dc.querySelectorAll('style,link[rel~="stylesheet"]');
+    if (!sheets.length) dc.remove();
+    else {
+      const keep = new Set();
+      sheets.forEach((n) => { for (let p = n; p && p !== dc; p = p.parentNode) keep.add(p); });
+      const prune = (el) => {
+        for (const c of [...el.childNodes]) {
+          if (!keep.has(c)) c.remove();
+          else if (c.tagName !== "STYLE" && c.tagName !== "LINK") prune(c);
+        }
+      };
+      prune(dc);
+      dc.style.setProperty("display", "none", "important");
+      const links = [...dc.querySelectorAll("link")];
+      let tries = 0;
+      const retire = () => {
+        const done = links.every((l) => {
+          const c = [...doc.head.querySelectorAll("link")].find((h) => h.getAttribute("href") === l.getAttribute("href"));
+          return !c || !!c.sheet && c.media === l.media;
+        });
+        if (done || ++tries > 100) dc.remove();
+        else setTimeout(retire, 50);
+      };
+      retire();
+    }
+  }
   var __defProp = Object.defineProperty;
   var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
   var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
@@ -155,6 +254,7 @@
   function boot(runtime, doc = document) {
     const parsed = parseDcDocument(doc);
     if (!parsed) return null;
+    if (tqKeepStatic) parsed.template = parsed.template.replace(/(<i\b[^>]*\bdata-lucide\b[^>]*>)<svg\b[\s\S]*?<\/svg>(?=<\/i>)/g, "$1");
     const React = getReact();
     const rootName = rootNameForDocument(doc, location);
     runtime.markFetched(rootName);
@@ -168,7 +268,14 @@
     const dc = doc.querySelector("x-dc");
     const hostEl = doc.createElement("div");
     hostEl.id = "dc-root";
-    dc.replaceWith(hostEl);
+    if (tqKeepStatic) {
+      // TopQuote: the server's copy stays on screen; React draws into a hidden twin placed
+      // before it (so getElementById finds React's elements) and tqSwapIn() exchanges them
+      // in the same frame React commits.
+      hostEl.style.display = "none";
+      dc.parentNode.insertBefore(hostEl, dc);
+      tqPendingSwap = () => tqSwapIn(doc, dc, hostEl);
+    } else dc.replaceWith(hostEl);
     if (!parsed.preview) {
       const s = doc.createElement("style");
       s.textContent = FULL_PAGE_CSS;
@@ -178,6 +285,7 @@
     const entry = runtime.registry.get(rootName);
     function StandaloneRoot() {
       const [, setTick] = React.useState(0);
+      React.useLayoutEffect(tqRunPendingSwap, []);
       React.useEffect(() => {
         const sub = () => setTick((n) => n + 1);
         entry.subs.add(sub);
@@ -895,6 +1003,7 @@
         this.__needsDidMount = true;
       }
       componentDidMount() {
+        tqRunPendingSwap();
         registry.get(this.__name).subs.add(this.__sub);
         try {
           this.logic.componentDidMount();
@@ -1571,9 +1680,11 @@
   }
 
   // src/index.ts
-  var REACT_URL = "https://unpkg.com/react@18.3.1/umd/react.production.min.js";
+  // TopQuote: served from this site (same files as unpkg, same integrity hashes), so no
+  // separate connection to unpkg.com is needed before the page can start.
+  var REACT_URL = "/vendor/react-18.3.1.production.min.js";
   var REACT_SRI = "sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z";
-  var REACT_DOM_URL = "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js";
+  var REACT_DOM_URL = "/vendor/react-dom-18.3.1.production.min.js";
   var REACT_DOM_SRI = "sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1";
   function hideRawTemplate() {
     const s = document.createElement("style");
@@ -1653,10 +1764,31 @@
     };
     Object.assign(window, api);
     window.__dcContentKeyed = true;
-    if (document.readyState !== "loading") api.__dcBoot();
-    else document.addEventListener("DOMContentLoaded", () => api.__dcBoot());
+    // TopQuote: React's first render is one long task. With React already loaded (it now comes
+    // from this site, in parallel), it could run before the browser has painted anything, so
+    // the server copy is given one frame on screen first; a hidden tab (no frames) boots on the
+    // timer instead.
+    const bootSoon = () => {
+      if (!tqKeepStatic) return api.__dcBoot();
+      let booted = false;
+      const go = () => { if (!booted) { booted = true; api.__dcBoot(); } };
+      requestAnimationFrame(() => setTimeout(go, 0));
+      setTimeout(go, 300);
+    };
+    if (document.readyState !== "loading") bootSoon();
+    else document.addEventListener("DOMContentLoaded", bootSoon);
+    if (tqKeepStatic) {
+      // the server copy's icons, drawn once the icon script has run (boot() leaves them out of
+      // the template React renders from, so React's copy is drawn exactly as before)
+      // (window.__safeIcons comes from services-menu.js, a later deferred script)
+      const icons = () => { try { if (window.__safeIcons) window.__safeIcons(); } catch {} };
+      document.addEventListener("DOMContentLoaded", icons);
+      window.addEventListener("load", icons);
+      setTimeout(icons, 0);
+    }
   }
-  hideRawTemplate();
+  tqKeepStatic = tqStaticMarkup();
+  if (!tqKeepStatic) hideRawTemplate();
   loadReactUmd().then(init).catch((err) => {
     console.error("[dc] failed to load React or boot:", err);
     throw err;
