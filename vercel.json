@@ -621,26 +621,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
-   "destination": "/blog-claiming",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk.html{/}?",
-   "destination": "/blog-claiming",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
-   "destination": "/blog-claiming",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
-   "destination": "/blog-claiming",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-how-much-life-insurance-do-i-need-uk{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -2466,6 +2446,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
+   "destination": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
+   "destination": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/how-many-parents-are-without-life-insurance{/}?",
    "destination": "/blog-how-many-parents-are-without-life-insurance",
    "statusCode": 301
@@ -3637,22 +3627,22 @@
   },
   {
    "source": "/blog/:cat/how-is-life-insurance-paid-out-a-plain-english-uk-guide{/}?",
-   "destination": "/blog-claiming",
+   "destination": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk",
    "statusCode": 301
   },
   {
    "source": "/blog/how-is-life-insurance-paid-out-a-plain-english-uk-guide{/}?",
-   "destination": "/blog-claiming",
+   "destination": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk",
    "statusCode": 301
   },
   {
    "source": "/blog/:cat/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk-refresh{/}?",
-   "destination": "/blog-claiming",
+   "destination": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk",
    "statusCode": 301
   },
   {
    "source": "/blog/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk-refresh{/}?",
-   "destination": "/blog-claiming",
+   "destination": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk",
    "statusCode": 301
   },
   {
@@ -4328,6 +4318,11 @@
   {
    "source": "/how-do-life-insurance-companies-obtain-your-medical-information{/}?",
    "destination": "/blog-how-do-life-insurance-companies-obtain-your-medical-information",
+   "statusCode": 301
+  },
+  {
+   "source": "/how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk{/}?",
+   "destination": "/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk",
    "statusCode": 301
   },
   {

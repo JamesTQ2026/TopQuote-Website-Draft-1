@@ -287,8 +287,8 @@ const RETIRED = {
   'putting-life-insurance-in-trust-a-uk-guide': '/blog-is-life-insurance-part-of-your-estate',
   'life-insurance-beneficiary-rules': '/blog-is-life-insurance-part-of-your-estate',
   'do-you-need-a-medical-for-life-insurance': '/blog-how-do-life-insurance-companies-obtain-your-medical-information',
-  'how-is-life-insurance-paid-out-a-plain-english-uk-guide': '/blog-claiming',
-  'how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk-refresh': '/blog-claiming',
+  'how-is-life-insurance-paid-out-a-plain-english-uk-guide': '/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk',  // approved post 44 (OW 8342), live 8 Dec 2026
+  'how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk-refresh': '/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk',  // approved post 44 (OW 8342), live 8 Dec 2026
   'critical-illness-cover-for-cancer-what-it-covers': '/blog-what-is-critical-illness-cover-and-why-you-might-need-it',
   'can-you-have-more-than-one-life-insurance-policy-2': '/blog-can-you-have-more-than-one-life-insurance-policy',
   'life-insurance-and-dangerous-hobbies-what-uk-insurers-ask': '/blog-what-factors-affect-a-life-insurance-quote',
