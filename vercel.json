@@ -541,26 +541,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/can-you-have-two-life-insurance-policies-in-the-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/can-you-have-two-life-insurance-policies-in-the-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-critical-illness-cover-mental-health-uk{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -618,26 +598,6 @@
   {
    "source": "/blog/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
    "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-much-life-insurance-do-i-need-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-much-life-insurance-do-i-need-uk.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/how-much-life-insurance-do-i-need-uk{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/how-much-life-insurance-do-i-need-uk{/}?",
-   "destination": "/blog",
    "statusCode": 302
   },
   {
@@ -901,23 +861,83 @@
    "statusCode": 301
   },
   {
-   "source": "/blog-how-much-life-insurance-do-you-need{/}?",
-   "destination": "/blog-how-much-life-insurance-do-i-need-a-uk-guide",
+   "source": "/blog-how-much-life-insurance-do-i-need-a-uk-guide{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
    "statusCode": 301
   },
   {
-   "source": "/blog-how-much-life-insurance-do-you-need.html{/}?",
-   "destination": "/blog-how-much-life-insurance-do-i-need-a-uk-guide",
+   "source": "/blog-how-much-life-insurance-do-i-need-a-uk-guide.html{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
    "statusCode": 301
   },
   {
-   "source": "/blog/:cat/how-much-life-insurance-do-you-need{/}?",
-   "destination": "/blog-how-much-life-insurance-do-i-need-a-uk-guide",
+   "source": "/blog/:cat/how-much-life-insurance-do-i-need-a-uk-guide{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
    "statusCode": 301
   },
   {
-   "source": "/blog/how-much-life-insurance-do-you-need{/}?",
-   "destination": "/blog-how-much-life-insurance-do-i-need-a-uk-guide",
+   "source": "/blog/how-much-life-insurance-do-i-need-a-uk-guide{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-how-much-life-insurance-do-i-need-uk{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-how-much-life-insurance-do-i-need-uk.html{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/:cat/how-much-life-insurance-do-i-need-uk{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/how-much-life-insurance-do-i-need-uk{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk{/}?",
+   "destination": "/blog-can-you-have-more-than-one-life-insurance-policy",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-can-you-have-two-life-insurance-policies-in-the-uk.html{/}?",
+   "destination": "/blog-can-you-have-more-than-one-life-insurance-policy",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/:cat/can-you-have-two-life-insurance-policies-in-the-uk{/}?",
+   "destination": "/blog-can-you-have-more-than-one-life-insurance-policy",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/can-you-have-two-life-insurance-policies-in-the-uk{/}?",
+   "destination": "/blog-can-you-have-more-than-one-life-insurance-policy",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-how-much-life-insurance-do-parents-really-need{/}?",
+   "destination": "/blog-life-insurance-for-parents",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-how-much-life-insurance-do-parents-really-need.html{/}?",
+   "destination": "/blog-life-insurance-for-parents",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/:cat/how-much-life-insurance-do-parents-really-need{/}?",
+   "destination": "/blog-life-insurance-for-parents",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/how-much-life-insurance-do-parents-really-need{/}?",
+   "destination": "/blog-life-insurance-for-parents",
    "statusCode": 301
   },
   {
@@ -2466,23 +2486,13 @@
    "statusCode": 301
   },
   {
-   "source": "/blog/:cat/how-much-life-insurance-do-i-need-a-uk-guide{/}?",
-   "destination": "/blog-how-much-life-insurance-do-i-need-a-uk-guide",
+   "source": "/blog/:cat/how-much-life-insurance-do-you-need{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
    "statusCode": 301
   },
   {
-   "source": "/blog/how-much-life-insurance-do-i-need-a-uk-guide{/}?",
-   "destination": "/blog-how-much-life-insurance-do-i-need-a-uk-guide",
-   "statusCode": 301
-  },
-  {
-   "source": "/blog/:cat/how-much-life-insurance-do-parents-really-need{/}?",
-   "destination": "/blog-how-much-life-insurance-do-parents-really-need",
-   "statusCode": 301
-  },
-  {
-   "source": "/blog/how-much-life-insurance-do-parents-really-need{/}?",
-   "destination": "/blog-how-much-life-insurance-do-parents-really-need",
+   "source": "/blog/how-much-life-insurance-do-you-need{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
    "statusCode": 301
   },
   {
@@ -4331,13 +4341,8 @@
    "statusCode": 301
   },
   {
-   "source": "/how-much-life-insurance-do-i-need-a-uk-guide{/}?",
-   "destination": "/blog-how-much-life-insurance-do-i-need-a-uk-guide",
-   "statusCode": 301
-  },
-  {
-   "source": "/how-much-life-insurance-do-parents-really-need{/}?",
-   "destination": "/blog-how-much-life-insurance-do-parents-really-need",
+   "source": "/how-much-life-insurance-do-you-need{/}?",
+   "destination": "/blog-how-much-life-insurance-do-you-need",
    "statusCode": 301
   },
   {

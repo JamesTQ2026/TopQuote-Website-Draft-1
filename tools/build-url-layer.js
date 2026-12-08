@@ -219,9 +219,30 @@ const MERGED = {
   'family-life-insurance-2': '/blog-family-life-insurance',
   'life-insurance-after-divorce': '/blog-life-insurance-after-divorce-guide',
   'single-vs-joint-life-insurance': '/blog-joint-life-insurance-vs-single-a-uk-guide',
-  'how-much-life-insurance-do-you-need': '/blog-how-much-life-insurance-do-i-need-a-uk-guide',
+  // 8 Dec 2026 (James's merge table): keep the address Google already ranks, approved copy on it
+  'how-much-life-insurance-do-i-need-a-uk-guide': '/blog-how-much-life-insurance-do-you-need',      // post 04's copy now lives there
+  'how-much-life-insurance-do-i-need-uk': '/blog-how-much-life-insurance-do-you-need',              // post 48: do not publish
+  'can-you-have-two-life-insurance-policies-in-the-uk': '/blog-can-you-have-more-than-one-life-insurance-policy', // post 30's copy now lives there
+  'how-much-life-insurance-do-parents-really-need': '/blog-life-insurance-for-parents',             // into post 11
   'do-you-need-income-protection': '/blog-is-income-protection-insurance-worth-it',
 };
+// Merges that switch on by themselves the day the target post is live (approved and due),
+// so the old posts keep serving until then (8 Dec 2026 merge table, rows 7 and 8).
+const MERGE_WHEN_LIVE = {
+  // reviewing cover: the six old review posts -> the review checklist hub (post 101)
+  '8-times-you-should-review-your-life-cover': '/blog-life-insurance-review-checklist',
+  'always-check-your-changes': '/blog-life-insurance-review-checklist',
+  'renewing-your-life-insurance-policy-understanding-the-importance': '/blog-life-insurance-review-checklist',
+  'sum-assured': '/blog-life-insurance-review-checklist',
+  'the-importance-of-periodic-life-insurance-coverage-reviews-protecting-your-financial-future': '/blog-life-insurance-review-checklist',
+  'why-is-it-important-to-review-life-cover': '/blog-life-insurance-review-checklist',
+};
+{
+  const preLive = blogSlugs.filter((s) => !held.has(s) && !(s in MERGED));
+  for (const [slug, to] of Object.entries(MERGE_WHEN_LIVE)) {
+    if (blogSlugs.includes(slug) && !(slug in MERGED) && preLive.includes(to.replace(/^\/blog-/, ''))) MERGED[slug] = to;
+  }
+}
 const liveSlugs = blogSlugs.filter((s) => !held.has(s) && !(s in MERGED));
 
 const redirects = [];
@@ -242,6 +263,7 @@ const HELD_FALLBACK = {
   'over-50s-life-insurance': '/life-insurance',
 };
 for (const slug of held) {
+  if (slug in MERGED) continue;   // merged posts get the permanent redirect below instead
   const to = HELD_FALLBACK[slug] || '/blog';
   const post = to.match(/^\/blog-(.+)$/);
   if (post && !liveSlugs.includes(post[1])) throw new Error(`HELD_FALLBACK ${slug} points at a missing or unapproved post: ${to}`);
@@ -329,7 +351,14 @@ const RETIRED = {
   'life-insurance-for-unmarried-couples': '/blog-cohabiting-couples-and-life-insurance-uk-what-you-need-to-know',
   'life-insurance-for-unmarried-couples-what-to-know': '/blog-cohabiting-couples-and-life-insurance-uk-what-you-need-to-know',
 };
-for (const [slug, to] of Object.entries(RETIRED)) {
+// stopping payments -> the cancel spoke (post 98) the day it is live; until then the stand-in above
+const RETIRED_WHEN_LIVE = {
+  'what-happens-if-you-stop-paying-life-insurance': '/blog-what-happens-if-you-cancel-life-insurance',
+};
+for (const [slug, to] of Object.entries(RETIRED_WHEN_LIVE)) if (liveSlugs.includes(to.replace(/^\/blog-/, ''))) RETIRED[slug] = to;
+for (let [slug, to] of Object.entries(RETIRED)) {
+  const m0 = to.match(/^\/blog-(.+)$/);
+  if (m0 && m0[1] in MERGED) to = MERGED[m0[1]];   // the stand-in itself was merged: go straight to where it went
   const post = to.match(/^\/blog-(.+)$/);
   if (post && !liveSlugs.includes(post[1])) throw new Error(`RETIRED ${slug} points at a missing or unapproved post: ${to}`);
   if (liveSlugs.includes(slug) || held.has?.(slug) || (Array.isArray(held) && held.includes(slug))) throw new Error(`RETIRED ${slug} is a current post; remove it from RETIRED`);

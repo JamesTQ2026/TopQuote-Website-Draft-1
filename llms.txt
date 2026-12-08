@@ -36,6 +36,7 @@ Top Quote Limited is an appointed representative of The Openwork Partnership, a 
 - [Careers](https://www.top-quote.co.uk/careers): Careers at TopQuote, a specialist UK life insurance and protection broker. See current opportunities and apply.
 
 ## Guides
+- [Can You Have Two Life Insurance Policies in the UK?](https://www.top-quote.co.uk/blog-can-you-have-more-than-one-life-insurance-policy): There is no general limit in the UK on how many life insurance policies you can hold at any one time, and people regularly hold two or more policies at once.
 - [How Long Does a Life Insurance Claim Take to Pay Out in the UK?](https://www.top-quote.co.uk/blog-how-long-does-a-life-insurance-claim-take-to-pay-out-in-the-uk): When a life insurance policy is in place, one of the most important practical questions for beneficiaries is how long it takes to receive the payout.
 - [Life Insurance for First-Time Buyers UK: What You Need to Know](https://www.top-quote.co.uk/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know): Taking on a mortgage for the first time is one of the most significant financial commitments most people make.
 - [Waiver of Premium: What It Is and Whether You Need It](https://www.top-quote.co.uk/blog-waiver-of-premium-what-it-is-and-whether-you-need-it): Waiver of premium is an optional add-on available when taking out a life insurance policy.
@@ -44,7 +45,7 @@ Top Quote Limited is an appointed representative of The Openwork Partnership, a 
 - [Decreasing Term vs Level Term Life Insurance: What Is the Difference?](https://www.top-quote.co.uk/blog-decreasing-term-vs-level-term-life-insurance-what-is-the-difference): When you take out life insurance in the UK, one of the first decisions you will face is whether to choose decreasing term or level term cover.
 - [What Is Income Protection Insurance?](https://www.top-quote.co.uk/blog-income-protection-insurance): Income protection insurance pays you a regular, tax-free income if you cannot work because of illness or injury.
 - [Is Income Protection Insurance Worth It?](https://www.top-quote.co.uk/blog-is-income-protection-insurance-worth-it): The honest answer is: it depends on you, and we are not going to pretend otherwise.
-- [How Much Life Insurance Do I Need? A UK Guide](https://www.top-quote.co.uk/blog-how-much-life-insurance-do-i-need-a-uk-guide)
+- [How Much Life Insurance Do I Need? A UK Guide](https://www.top-quote.co.uk/blog-how-much-life-insurance-do-you-need)
 - [Income Protection for the Self-Employed](https://www.top-quote.co.uk/blog-income-protection-for-the-self-employed)
 - [How to Buy Life Insurance in the UK: A Plain-English Guide](https://www.top-quote.co.uk/blog-buying-life-insurance): Buying life insurance in the UK is more straightforward than many people expect.
 - [Joint Life Insurance vs Single: A UK Guide](https://www.top-quote.co.uk/blog-joint-life-insurance-vs-single-a-uk-guide): If you and your partner are thinking about cover, one of the first decisions is whether to take a single joint policy between you or a separate policy each.
@@ -101,7 +102,6 @@ Top Quote Limited is an appointed representative of The Openwork Partnership, a 
 - [Life insurance when pregnant](https://www.top-quote.co.uk/blog-life-insurance-when-pregnant)
 - [What happens if you outlive your life insurance term?](https://www.top-quote.co.uk/blog-what-happens-if-you-outlive-your-life-insurance-term)
 - [What’s the difference between critical illness and terminal illness?](https://www.top-quote.co.uk/blog-whats-the-difference-between-critical-illness-and-terminal-illness): Some of the language in the insurance world can be confusing, and many people ask us about the difference between critical and terminal illness.
-- [Can you have more than one life insurance policy?](https://www.top-quote.co.uk/blog-can-you-have-more-than-one-life-insurance-policy)
 - [Choosing the right length of time for your life insurance cover](https://www.top-quote.co.uk/blog-choosing-the-right-length-of-time-for-your-life-insurance-cover): Life insurance is designed to provide a degree of financial security for your loved ones in the event of your death.
 - [Do I need life insurance if I’m single?](https://www.top-quote.co.uk/blog-do-i-need-life-insurance-if-im-single): There are various situations where getting individual life insurance as a single person could be good idea.
 - [Self-employed life insurance](https://www.top-quote.co.uk/blog-self-employed-life-insurance): Becoming self-employed for the first time can offer a lot of benefits - not least the freedom to work where you want, when you want, and for who you want.
@@ -128,7 +128,6 @@ Top Quote Limited is an appointed representative of The Openwork Partnership, a 
 - [Why Is It Important to Review Your Life Cover?](https://www.top-quote.co.uk/blog-why-is-it-important-to-review-life-cover): If you have life insurance in place, it is likely because you want to protect your loved ones and provide them with financial stability in the future.
 - [How to Make a Life Insurance Claim](https://www.top-quote.co.uk/blog-how-to-make-life-insurance-claim)
 - [Skiing in Britain? It’s better than you might think](https://www.top-quote.co.uk/blog-skiing-in-britain-its-better-than-you-might-think)
-- [How Much Life Insurance Do Parents Really Need?](https://www.top-quote.co.uk/blog-how-much-life-insurance-do-parents-really-need): A lot of parents like to spoil their kids. It’s instinct.
 - [Organise Your Life With These 10 Habits](https://www.top-quote.co.uk/blog-organise-your-life-with-these-10-habits): - Write things down Writing things down can be hugely beneficial in helping you organise your thoughts.
 - [10 organisation hacks to declutter your home](https://www.top-quote.co.uk/blog-10-organisation-hacks-to-declutter-your-home): January is a time to start afresh and plan for the year ahead.
 - [8 times you should review your life cover](https://www.top-quote.co.uk/blog-8-times-you-should-review-your-life-cover): Graduation. You’ve reached the pinnacle milestone in education and your future is awaiting you with open arms.
