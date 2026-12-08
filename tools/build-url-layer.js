@@ -354,6 +354,7 @@ const RETIRED = {
 // stopping payments -> the cancel spoke (post 98) the day it is live; until then the stand-in above
 const RETIRED_WHEN_LIVE = {
   'what-happens-if-you-stop-paying-life-insurance': '/blog-what-happens-if-you-cancel-life-insurance',
+  'can-you-cancel-life-insurance-what-happens-when-you-do': '/blog-can-you-cancel-life-insurance',   // old cancel post -> post 96
 };
 for (const [slug, to] of Object.entries(RETIRED_WHEN_LIVE)) if (liveSlugs.includes(to.replace(/^\/blog-/, ''))) RETIRED[slug] = to;
 for (let [slug, to] of Object.entries(RETIRED)) {
