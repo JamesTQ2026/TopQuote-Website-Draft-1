@@ -148,12 +148,91 @@
  ]
 }
 </script>
+<style>
+/* Kids Pass page redesign (Dec 2026) */
+body{background:#FFF7EE;}div:has(> nav[aria-label="Breadcrumb"]){background:#FFF7EE;}
+.kp-warm{background:radial-gradient(560px 560px at 90% -12%,rgba(255,236,170,.55),rgba(255,236,170,0) 70%),radial-gradient(460px 460px at -6% 112%,rgba(255,255,255,.28),rgba(255,255,255,0) 70%),linear-gradient(120deg,#FFA51F 0%,#FF6B3D 52%,#FF4F7B 100%) !important;color:#1B1838 !important;}
+.kp-warm .nav-link,.kp-warm .tq-hdr-tel,.kp-warm h1,.kp-warm .kp-hero p,.kp-warm .kp-hero span{color:#1B1838 !important;}
+.kp-warm .kp-hero img[alt="TopQuote"]{filter:brightness(0) opacity(.85) !important;}
+.kpA{--ink:#173B33;--body:#475853;--cream:#FFF7EE;--kp1:#FFA21A;--kp2:#FF4F7B;--pp:#D3192F;--teal:#159a9b;}
+.kpA ::selection{background:#FFD3B0;color:#173B33;}
+.kpA-what{background:var(--cream);padding:84px clamp(20px,5vw,40px) 40px;}
+.kpA-wrap{max-width:1100px;margin:0 auto;}
+nav[aria-label="Breadcrumb"]{max-width:1100px!important;}
+div:has(> nav[aria-label="Breadcrumb"]){padding-left:clamp(20px,5vw,40px)!important;padding-right:clamp(20px,5vw,40px)!important;}
+.kpA h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(30px,4vw,50px);line-height:1.1;font-weight:600;color:var(--ink);text-wrap:balance;letter-spacing:-.01em;}
+.kpA-lead{margin-top:20px;max-width:60ch;font-size:clamp(18px,1.55vw,21px);line-height:1.7;color:#33463F;}
+.kpA-tickets{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:52px;}
+.kpA-tk{--tilt:-1.4deg;filter:drop-shadow(0 22px 26px rgba(92,48,14,.16)) drop-shadow(0 2px 4px rgba(92,48,14,.08));}
+.kpA-tk + .kpA-tk{--tilt:1.2deg;}
+.kpA-tk.reveal{transform:translateY(60px) rotate(calc(var(--tilt) * 5));transition:opacity .7s ease,transform 1s cubic-bezier(.16,1,.3,1);}
+.kpA-tk + .kpA-tk.reveal{transition-delay:.12s;}
+.kpA-tk.reveal.in{transform:rotate(var(--tilt));}
+.kpA-tk.reveal.in:hover{transform:rotate(0deg) translateY(-6px);transition-duration:.45s;transition-delay:0s;}
+.kpA-ticket{--stub:176px;position:relative;display:grid;grid-template-columns:var(--stub) 1fr;min-height:100%;background:#fff;border-radius:20px;overflow:hidden;
+  -webkit-mask:radial-gradient(circle 14px at var(--stub) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at var(--stub) 100%,#0000 97%,#000) bottom/100% 51% no-repeat;
+          mask:radial-gradient(circle 14px at var(--stub) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at var(--stub) 100%,#0000 97%,#000) bottom/100% 51% no-repeat;}
+.kpA-stub{position:relative;display:flex;align-items:center;justify-content:center;padding:22px;}
+.kpA-stub::after{content:"";position:absolute;right:-1px;top:22px;bottom:22px;width:2px;background:radial-gradient(circle,rgba(255,255,255,.85) 1.3px,transparent 1.8px) 0 0/2px 10px repeat-y;}
+.kpA-tk--kids .kpA-stub{background:linear-gradient(165deg,var(--kp1),var(--kp2));}
+.kpA-tk--pop .kpA-stub{background:var(--pp);background-image:radial-gradient(circle at 50% 50%,rgba(255,255,255,.14) 2px,transparent 2.5px);background-size:16px 16px;}
+.kpA-stub img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 10px 22px -6px rgba(40,10,20,.45);transform:rotate(-4deg);}
+.kpA-tk--pop .kpA-stub img{background:#fff;padding:8px;transform:rotate(3deg);}
+.kpA-body{padding:30px 30px 32px 34px;font-size:16.5px;line-height:1.75;color:var(--body);}
+.kpA-body strong{display:block;margin-bottom:8px;font-family:'Playfair Display',Georgia,serif;font-size:27px;line-height:1.15;font-weight:600;color:var(--ink);}
+.kpA-tk--kids .kpA-body strong{color:#B8340F !important;}
+.kpA-tk--pop .kpA-body strong{color:var(--pp) !important;}
+.kpA-how{background:var(--cream);padding:56px clamp(20px,5vw,40px) 96px;}
+.kpA-track{list-style:none;display:flex;flex-direction:column;gap:16px;margin-top:40px;}
+.kpA-step{--c:var(--teal);position:relative;display:flex;align-items:center;gap:24px;background:#fff;border:1px solid #F1E3D3;border-radius:18px;padding:22px 28px;overflow:hidden;
+  box-shadow:0 1px 0 rgba(23,59,51,.04),0 12px 30px -16px rgba(90,45,10,.28);transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,opacity .6s;}
+.kpA-step:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(23,59,51,.04),0 20px 38px -18px rgba(90,45,10,.38);}
+.kpA-step:nth-child(1){--c:var(--teal);}
+.kpA-step:nth-child(2){--c:#D9620B;}
+.kpA-step:nth-child(3){--c:#D93463;}
+.kpA-step:nth-child(4){--c:var(--pp);}
+.kpA-tok{flex:none;display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:50%;color:#fff;background:var(--c);
+  font-family:'Playfair Display',Georgia,serif;font-variant-numeric:lining-nums;font-size:24px;font-weight:700;line-height:1;
+  box-shadow:0 0 0 6px color-mix(in srgb,var(--c) 13%,#fff),0 8px 16px -6px rgba(80,30,10,.35);}
+.kpA-step > div{flex:1;display:flex;align-items:center;gap:22px;min-width:0;}
+.kpA-step p{order:1;flex:1;margin:0;font-size:16px;line-height:1.7;color:var(--body);}
+.kpA-step .kp-ic{order:2;flex:none;width:46px;height:46px;padding:12px;margin:0;border-radius:14px;color:var(--c);background:color-mix(in srgb,var(--c) 10%,#fff);}
+.kpA-step a{color:#0F7C7D;font-weight:700;text-underline-offset:3px;}
+.kpA-step a:hover{color:var(--pp);}
+.kpA-step.reveal{transition-delay:calc(var(--i) * 90ms);}
+.kpA-note{display:flex;gap:18px;align-items:center;margin-top:40px;padding:24px 30px;border-radius:18px;background:#EAF7F7;border:1px solid #BFE6E6;
+  box-shadow:0 14px 30px -18px rgba(15,124,125,.45);}
+.kpA-note .kp-ic{flex:none;width:40px;height:40px;padding:9px;margin:0;border-radius:50%;background:#1EBABB;color:#fff;}
+.kpA-note p{font-size:15px;line-height:1.75;color:#24423B;margin:0;}
+.kpA-note strong{color:#0F7C7D !important;letter-spacing:.04em;}
+@media (max-width:900px){
+  .kpA-tickets{grid-template-columns:1fr;gap:28px;}
+}
+@media (max-width:600px){
+  .kpA-step{gap:16px;padding:18px;}
+  .kpA-tok{width:44px;height:44px;font-size:20px;box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 13%,#fff),0 6px 12px -5px rgba(80,30,10,.35);}
+  .kpA-step .kp-ic{display:none;}
+  .kpA-note{padding:20px;gap:14px;}
+  .kpA-note .kp-ic{width:34px;height:34px;padding:7px;}
+  .kpA-tk{--tilt:-.7deg;}
+  .kpA-tk + .kpA-tk{--tilt:.6deg;}
+  .kpA-ticket{--stubH:124px;grid-template-columns:1fr;grid-template-rows:var(--stubH) auto;
+    -webkit-mask:radial-gradient(circle 14px at 0 var(--stubH),#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% var(--stubH),#0000 97%,#000) right/51% 100% no-repeat;
+            mask:radial-gradient(circle 14px at 0 var(--stubH),#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% var(--stubH),#0000 97%,#000) right/51% 100% no-repeat;}
+  .kpA-stub{padding:14px;}
+  .kpA-stub::after{left:22px;right:22px;top:auto;bottom:-1px;width:auto;height:2px;background:radial-gradient(circle,rgba(255,255,255,.85) 1.3px,transparent 1.8px) 0 0/10px 2px repeat-x;}
+  .kpA-stub img{width:auto;height:94px;}
+  .kpA-body{padding:22px 22px 26px;}
+  .kpA-body strong{font-size:25px;}
+}
+@media (prefers-reduced-motion:reduce){.kpA-tk.reveal{transform:rotate(var(--tilt)) !important;}}
+</style>
 </head>
 <body>
 <div style="width:100%;overflow-x:clip;background:#F6F7FB;color:#1B3A33;">
 
   <!-- ============ HERO (brand teal, fixed height) ============ -->
-  <section style="position:relative;background:linear-gradient(118deg,#159a9b 0%,#1EBABB 55%,#3fd3d4 100%);color:#fff;overflow:hidden;">
+  <section class="kp-warm" style="position:relative;background:linear-gradient(118deg,#159a9b 0%,#1EBABB 55%,#3fd3d4 100%);color:#fff;overflow:hidden;">
     <header style="position:relative;z-index:5;padding:30px clamp(24px,5vw,84px);display:flex;align-items:center;justify-content:space-between;gap:40px;">
       <a href="/" style="display:flex;align-items:center;"><img src="assets/topquote-logo-420w.webp" srcset="assets/topquote-logo-210w.webp 210w, assets/topquote-logo-420w.webp 420w" sizes="(max-width: 980px) 117px, 139px" alt="TopQuote" style="height:38px;width:auto;display:block;" width="1872" height="514"></a>
       <nav style="display:flex;align-items:center;gap:20px;font-size:16px;font-weight:600;">
@@ -193,44 +272,32 @@
   </div>
 
   <!-- ============ WHAT IS IT ============ -->
-  <section style="background:#F6F7FB;padding:70px clamp(24px,5vw,40px) 30px;">
-    <div style="max-width:1000px;margin:0 auto;">
-      <h2 class="reveal arva-h" style="font-size:clamp(30px,4vw,48px);line-height:1.12;font-weight:600;color:#173B33;margin-bottom:30px;">What is Kids Pass and Popcorn Pass?</h2>
-      <div class="reveal" style="display:flex;flex-direction:column;gap:20px;color:#5B6B66;font-size:16.5px;line-height:1.85;">
-        <p>When you take out a life/CIC policy with TopQuote you’ll qualify for 12 months free access to Kids Pass or Popcorn Pass, the choice is yours!</p>
-        <p><strong style="color:#173B33;">Kids Pass</strong> is the UK’s leading family days out and discount membership. You can save on everything from holidays, theme parks, eating out, going to the cinema, or even visiting the zoo.</p>
-        <p><strong style="color:#173B33;">Popcorn Pass</strong> offers up to 40% off the UK’s major cinema retailers, whilst also offering up to 50% off some of the highstreets best restaurants.</p>
+  <div class="kpA">
+  <section class="kpA-what">
+    <div class="kpA-wrap">
+      <h2 class="reveal">What is Kids Pass and Popcorn Pass?</h2>
+      <p class="kpA-lead reveal">When you take out a life/CIC policy with TopQuote you’ll qualify for 12 months free access to Kids Pass or Popcorn Pass, the choice is yours!</p>
+      <div class="kpA-tickets">
+        <div class="kpA-tk kpA-tk--kids reveal"><div class="kpA-ticket"><div class="kpA-stub"><img src="assets/kidspass-logo-447w.webp" alt="Kids Pass" width="447" height="447" loading="lazy" decoding="async"></div><div class="kpA-body"><p><strong style="color:#173B33;">Kids Pass</strong> is the UK’s leading family days out and discount membership. You can save on everything from holidays, theme parks, eating out, going to the cinema, or even visiting the zoo.</p></div></div></div>
+        <div class="kpA-tk kpA-tk--pop reveal"><div class="kpA-ticket"><div class="kpA-stub"><img src="assets/popcornpass-logo-352w.webp" alt="Popcorn Pass" width="352" height="308" loading="lazy" decoding="async"></div><div class="kpA-body"><p><strong style="color:#173B33;">Popcorn Pass</strong> offers up to 40% off the UK’s major cinema retailers, whilst also offering up to 50% off some of the highstreets best restaurants.</p></div></div></div>
       </div>
     </div>
   </section>
 
   <!-- ============ HOW TO ACCESS ============ -->
-  <section style="background:#F6F7FB;padding:50px clamp(24px,5vw,40px) 90px;">
-    <div style="max-width:1000px;margin:0 auto;">
-      <h2 class="reveal arva-h" style="font-size:clamp(26px,3.4vw,40px);font-weight:600;color:#173B33;margin-bottom:36px;">Here’s how to access Kids Pass &amp; Popcorn Pass</h2>
-      <div class="reveal" style="display:flex;flex-direction:column;gap:18px;">
-        <div style="background:#fff;border-radius:14px;padding:24px 28px;box-shadow:0 8px 24px rgba(20,40,35,.06);display:flex;gap:18px;align-items:center;">
-          <span class="tq-num step-num kp-step" style="flex:none;width:38px;height:38px;border-radius:50%;background:#1EBABB;color:#fff;font-family:'Playfair Display',serif;font-weight:600;font-size:19px;display:flex;align-items:center;justify-content:center;">1</span>
-          <p style="color:#5B6B66;font-size:16px;line-height:1.7;margin-top:0;">Purchase a life insurance/CIC policy from TopQuote.</p>
-        </div>
-        <div style="background:#fff;border-radius:14px;padding:24px 28px;box-shadow:0 8px 24px rgba(20,40,35,.06);display:flex;gap:18px;align-items:center;">
-          <span class="tq-num step-num kp-step" style="flex:none;width:38px;height:38px;border-radius:50%;background:#1EBABB;color:#fff;font-family:'Playfair Display',serif;font-weight:600;font-size:19px;display:flex;align-items:center;justify-content:center;">2</span>
-          <p style="color:#5B6B66;font-size:16px;line-height:1.7;margin-top:0;">Visit <a href="https://www.kidspass.co.uk" target="_blank" rel="noopener" style="font-weight:700;">www.kidspass.co.uk</a> or <a href="https://www.popcornpass.co.uk" target="_blank" rel="noopener" style="font-weight:700;">www.popcornpass.co.uk</a>.</p>
-        </div>
-        <div style="background:#fff;border-radius:14px;padding:24px 28px;box-shadow:0 8px 24px rgba(20,40,35,.06);display:flex;gap:18px;align-items:center;">
-          <span class="tq-num step-num kp-step" style="flex:none;width:38px;height:38px;border-radius:50%;background:#1EBABB;color:#fff;font-family:'Playfair Display',serif;font-weight:600;font-size:19px;display:flex;align-items:center;justify-content:center;">3</span>
-          <p style="color:#5B6B66;font-size:16px;line-height:1.7;margin-top:0;">Input the unique serial number (which we’ll send to you when your policy goes live) and your details onto the website above.</p>
-        </div>
-        <div style="background:#fff;border-radius:14px;padding:24px 28px;box-shadow:0 8px 24px rgba(20,40,35,.06);display:flex;gap:18px;align-items:center;">
-          <span class="tq-num step-num kp-step" style="flex:none;width:38px;height:38px;border-radius:50%;background:#1EBABB;color:#fff;font-family:'Playfair Display',serif;font-weight:600;font-size:19px;display:flex;align-items:center;justify-content:center;">4</span>
-          <p style="color:#5B6B66;font-size:16px;line-height:1.7;margin-top:0;">Once you have successfully completed the registration process, an activation email will be sent to the email address entered on the website confirming your 12-month membership!</p>
-        </div>
-      </div>
-      <div class="reveal" style="margin-top:34px;background:#EAEDFB;border-radius:14px;padding:26px 30px;">
-        <p style="color:#5B6B66;font-size:14.5px;line-height:1.75;"><strong style="color:#173B33;">NOTE:</strong> Please ensure you check your junk/spam folders to ensure that you are in receipt of all relevant communications. It is your responsibility to do so. *Policy premiums must be maintained for the entirety of the offer. Full details, terms and conditions are available on request.</p>
-      </div>
+  <section class="kpA-how">
+    <div class="kpA-wrap">
+      <h2 class="reveal">Here’s how to access Kids Pass &amp; Popcorn Pass</h2>
+      <ol class="kpA-track">
+        <li class="kpA-step reveal" style="--i:0"><span class="kpA-tok tq-num">1</span><div><i data-lucide="shield-check" class="kp-ic" aria-hidden="true"></i><p>Purchase a life insurance/CIC policy from TopQuote.</p></div></li>
+        <li class="kpA-step reveal" style="--i:1"><span class="kpA-tok tq-num">2</span><div><i data-lucide="search" class="kp-ic" aria-hidden="true"></i><p>Visit <a href="https://www.kidspass.co.uk" target="_blank" rel="noopener" style="font-weight:700;">www.kidspass.co.uk</a> or <a href="https://www.popcornpass.co.uk" target="_blank" rel="noopener" style="font-weight:700;">www.popcornpass.co.uk</a>.</p></div></li>
+        <li class="kpA-step reveal" style="--i:2"><span class="kpA-tok tq-num">3</span><div><i data-lucide="file-check" class="kp-ic" aria-hidden="true"></i><p>Input the unique serial number (which we’ll send to you when your policy goes live) and your details onto the website above.</p></div></li>
+        <li class="kpA-step reveal" style="--i:3"><span class="kpA-tok tq-num">4</span><div><i data-lucide="mail" class="kp-ic" aria-hidden="true"></i><p>Once you have successfully completed the registration process, an activation email will be sent to the email address entered on the website confirming your 12-month membership!</p></div></li>
+      </ol>
+      <div class="kpA-note reveal"><i data-lucide="bell" class="kp-ic" aria-hidden="true"></i><p><strong style="color:#173B33;">NOTE:</strong> Please ensure you check your junk/spam folders to ensure that you are in receipt of all relevant communications. It is your responsibility to do so. *Policy premiums must be maintained for the entirety of the offer. Full details, terms and conditions are available on request.</p></div>
     </div>
   </section>
+  </div>
 
   <!-- ============ CONTACT FORM (same as the homepage; sends to /api/contact) ============ -->
   <section id="contactSection" data-screen-label="Contact" style="background:#EAEDFB;padding:90px clamp(24px,5vw,40px);">
