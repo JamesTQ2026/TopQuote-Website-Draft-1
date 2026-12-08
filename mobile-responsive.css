@@ -1522,6 +1522,8 @@ body:has(.hero-ring) header .nav-dd > a[href="/life-insurance"]:hover { backgrou
     width: 24px !important; height: 24px !important;
     flex: 0 0 24px !important;
   }
+  /* call-time chips: room between the tick box and its bubble */
+  #cfForm label.cf-chip { gap: 14px !important; }
   #cfForm label {
     min-height: 44px !important;
     display: flex !important;
@@ -1691,7 +1693,7 @@ body:has(.hero-ring) header .nav-dd > a[href="/life-insurance"]:hover { backgrou
 }
 @media (max-width: 700px) {
   .sc-host #letterCard { position: relative !important; }
-  #letterCard::after { right: -52px; bottom: 214px; width: 222px; height: 140px; }
+  #letterCard::after { right: -14px; bottom: 214px; width: 206px; height: 130px; }
 }
 
 /* 91. Trustpilot cards: the "★ Trustpilot" title row is caught by the inline
