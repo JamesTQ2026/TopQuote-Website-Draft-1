@@ -601,26 +601,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -2696,6 +2676,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/key-steps-to-take-to-have-a-more-positive-mental-attitude{/}?",
    "destination": "/blog-key-steps-to-take-to-have-a-more-positive-mental-attitude",
    "statusCode": 301
@@ -4438,6 +4428,11 @@
   {
    "source": "/joint-life-insurance-vs-single-a-uk-guide{/}?",
    "destination": "/blog-joint-life-insurance-vs-single-a-uk-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
    "statusCode": 301
   },
   {
