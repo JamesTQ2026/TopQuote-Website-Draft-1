@@ -1037,7 +1037,7 @@
   },
   {
    "source": "/contact-altrincham{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
@@ -1057,17 +1057,17 @@
   },
   {
    "source": "/contact-manchester{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/contact-salford{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/contact-stockport{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
@@ -1106,48 +1106,63 @@
    "statusCode": 301
   },
   {
+   "source": "/life-insurance-manchester{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact%20Manchester.dc.html{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact Manchester.dc.html{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
    "source": "/life-insurance-altrincham{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/Contact%20Altrincham.dc.html{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/Contact Altrincham.dc.html{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/life-insurance-salford{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/Contact%20Salford.dc.html{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/Contact Salford.dc.html{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/life-insurance-stockport{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/Contact%20Stockport.dc.html{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/Contact Stockport.dc.html{/}?",
-   "destination": "/life-insurance-manchester",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
@@ -1553,16 +1568,6 @@
   {
    "source": "/Contact Macclesfield.dc.html{/}?",
    "destination": "/life-insurance-macclesfield",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact%20Manchester.dc.html{/}?",
-   "destination": "/life-insurance-manchester",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact Manchester.dc.html{/}?",
-   "destination": "/life-insurance-manchester",
    "statusCode": 301
   },
   {
@@ -4959,10 +4964,6 @@
   {
    "source": "/life-insurance-macclesfield",
    "destination": "/Contact%20Macclesfield.dc.html"
-  },
-  {
-   "source": "/life-insurance-manchester",
-   "destination": "/Contact%20Manchester.dc.html"
   },
   {
    "source": "/critical-illness",
