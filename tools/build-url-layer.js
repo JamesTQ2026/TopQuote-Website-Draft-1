@@ -605,6 +605,8 @@ ${items}
     info[slug] = {
       file, html, title,
       date: (bySlug[slug] && bySlug[slug].date) || '',
+      readMin: (bySlug[slug] && bySlug[slug].readMin) || 0,
+      excerpt: (bySlug[slug] && bySlug[slug].excerpt) || ((/<meta name="description" content="([^"]*)"/.exec(html) || [, ''])[1]),
       topics: new Set(Object.keys(TOPICS).filter((k) => TOPICS[k].test(text))),
       guide: /line-height:1\.15;">Tanweer Hussain</.test(card),
       fresh: /Approved by The Openwork Partnership on \d\d\/\d\d\/2026/.test(html),
@@ -617,9 +619,25 @@ ${items}
     return { t, shared, score: shared * 3 + (info[t].fresh ? 2 : 0) };
   }).filter((r) => r.shared > 0)
     .sort((a, b) => b.score - a.score || (info[b.t].date > info[a.t].date ? 1 : info[b.t].date < info[a.t].date ? -1 : 0) || (a.t < b.t ? -1 : 1));
-  const list = (picks, minW) =>
-    `<ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(${minW}px,1fr));gap:14px;">\n` +
-    picks.map((t) => `<li><a href="/blog-${t}" style="display:block;height:100%;box-sizing:border-box;background:#fff;border:1px solid #DCE1EC;border-radius:12px;padding:18px 20px;text-decoration:none;color:#173B33;font-weight:700;font-size:16px;line-height:1.4;">${esc(info[t].title)}<span style="display:block;margin-top:8px;color:#159a9b;font-size:13.5px;font-weight:700;">Read the guide &rsaquo;</span></a></li>`).join('\n') + `\n</ul>`;
+  // cards match the Blog page article grid (title, teal rule, excerpt, author, read time + date)
+  const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const nice = (d) => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(d || ''); return m ? `${+m[3]} ${MON[+m[2] - 1]} ${m[1]}` : ''; };
+  const ICON_CLOCK = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#1EBABB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>';
+  const ICON_CAL = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1EBABB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>';
+  const RG_CSS = '<style>.tq-rg{list-style:none;margin:0;padding:0;display:grid;gap:22px;grid-template-columns:repeat(var(--rg-c,2),minmax(0,1fr))}.tq-rg a{display:flex;flex-direction:column;height:100%;box-sizing:border-box;background:#fff;border-radius:16px;padding:28px 28px 24px;box-shadow:0 8px 24px rgba(20,40,35,.05);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}.tq-rg a:hover,.tq-rg a:focus-visible{transform:translateY(-3px);box-shadow:0 14px 32px rgba(20,40,35,.10)}.tq-rg a:hover .tq-rg-go{text-decoration:underline}@media (max-width:900px){.tq-rg{--rg-c:2!important}}@media (max-width:640px){.tq-rg{--rg-c:1!important}.tq-rg a{padding:24px 22px 20px}}@media (prefers-reduced-motion:reduce){.tq-rg a{transition:none}.tq-rg a:hover{transform:none}}</style>';
+  const card = (t) => {
+    const p = info[t];
+    const meta = [p.readMin ? `<span style="display:flex;align-items:center;gap:6px;color:#173B33;font-size:13.5px;font-weight:700;white-space:nowrap;">${ICON_CLOCK} ${p.readMin} min read</span>` : '',
+      nice(p.date) ? `<span style="display:flex;align-items:center;gap:6px;color:#8A94A6;font-size:13.5px;white-space:nowrap;">${ICON_CAL} ${nice(p.date)}</span>` : ''].join('');
+    return `<li><a href="/blog-${t}">` +
+      `<span class="arva-h" style="display:block;font-size:20px;font-weight:700;color:#173B33;line-height:1.25;margin:0 0 14px;">${esc(p.title)}</span>` +
+      `<span style="display:block;width:46px;height:3px;background:#1EBABB;border-radius:2px;margin:0 0 16px;"></span>` +
+      (p.excerpt ? `<span style="display:block;color:#7A867F;font-size:14.5px;line-height:1.65;margin:0 0 20px;flex:1;">${esc(p.excerpt)}</span>` : '<span style="flex:1;"></span>') +
+      `<span style="display:flex;align-items:center;gap:12px;margin:0 0 18px;"><span style="width:42px;height:42px;border-radius:50%;background:#1EBABB;flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;">T</span><span style="display:block;"><span class="arva-h" style="display:block;font-size:15.5px;font-weight:700;color:#173B33;">Tanweer Hussain</span><span style="display:block;color:#8A94A6;font-size:13px;">Protection Expert</span></span></span>` +
+      `<span style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;"><span style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">${meta}</span><span class="tq-rg-go" style="color:#159A9B;font-weight:700;font-size:14.5px;white-space:nowrap;">Read now &rsaquo;</span></span>` +
+      `</a></li>`;
+  };
+  const list = (picks, cols) => `${RG_CSS}\n<ul class="tq-rg" style="--rg-c:${cols};">\n` + picks.map(card).join('\n') + `\n</ul>`;
   // \r? : a Windows checkout (core.autocrlf) turns the block's line ends into CRLF; without it the old
   // block is not found and a second copy gets added on every local run
   const RE = /[ \t]*<!-- RELATED:START[\s\S]*?<!-- RELATED:END -->\r?\n/g;
@@ -631,9 +649,9 @@ ${items}
     let html = p.html.replace(RE, '');
     if (picks.length >= 2) {
       const block = `<!-- RELATED:START (generated by tools/build-url-layer.js, do not edit by hand) -->
-  <nav class="tq-related" aria-label="Related guides" style="max-width:900px;margin:34px auto 8px;font-family:'Mulish',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
-  <h2 class="arva-h" style="font-size:22px;font-weight:700;color:#173B33;margin:0 0 16px;">Related guides</h2>
-  ${list(picks, 260)}
+  <nav class="tq-related" aria-label="Related guides" style="max-width:900px;margin:40px auto 8px;font-family:'Mulish',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <h2 class="arva-h" style="font-size:clamp(24px,2.6vw,30px);font-weight:700;color:#173B33;margin:0 0 20px;">Related guides</h2>
+  ${list(picks, picks.length === 3 ? 3 : 2)}
   </nav>
   <!-- RELATED:END -->`;
       const i = html.indexOf('</article>', html.indexOf('class="tq-ac"'));
@@ -667,7 +685,7 @@ ${items}
   <section class="tq-related" aria-label="Helpful guides" style="background:#F6F7FB;padding:56px clamp(24px,5vw,40px);">
   <div style="max-width:1100px;margin:0 auto;">
   <h2 class="arva-h" style="font-size:clamp(24px,2.6vw,32px);font-weight:700;color:#173B33;margin:0 0 20px;">Helpful guides</h2>
-  ${list(picks, 280)}
+  ${list(picks, 3)}
   </div>
   </section>
   <!-- RELATED:END -->`;
