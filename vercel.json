@@ -741,26 +741,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -3056,6 +3036,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
+   "destination": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
+   "destination": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/simple-habits-for-a-healthier-lifestyle{/}?",
    "destination": "/blog-simple-habits-for-a-healthier-lifestyle",
    "statusCode": 301
@@ -4598,6 +4588,11 @@
   {
    "source": "/self-employed-life-insurance{/}?",
    "destination": "/blog-self-employed-life-insurance",
+   "statusCode": 301
+  },
+  {
+   "source": "/shareholder-protection-insurance-uk-keeping-control-of-your-business{/}?",
+   "destination": "/blog-shareholder-protection-insurance-uk-keeping-control-of-your-business",
    "statusCode": 301
   },
   {
