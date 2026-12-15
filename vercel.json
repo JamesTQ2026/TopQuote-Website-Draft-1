@@ -541,6 +541,26 @@
    "statusCode": 302
   },
   {
+   "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment.html{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/:cat/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
+   "source": "/blog/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
+   "destination": "/blog",
+   "statusCode": 302
+  },
+  {
    "source": "/blog-critical-illness-cover-mental-health-uk{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -677,26 +697,6 @@
   },
   {
    "source": "/blog/life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment{/}?",
    "destination": "/blog",
    "statusCode": 302
   },

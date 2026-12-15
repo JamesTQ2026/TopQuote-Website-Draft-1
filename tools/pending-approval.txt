@@ -30,3 +30,4 @@ term-life-insurance-explained                                                   
 how-life-insurance-pays-for-a-funeral                                                           # held 2026-12-03  How Life Insurance Pays for a Funeral (guide-page format; waits for the guide pages, James)
 income-protection-deferred-periods                                                              # held 2026-12-03  Income Protection Deferred Periods (guide-page format; waits for the guide pages, James)
 life-insurance-and-bmi                                                                          # held 2026-12-03  Life Insurance and BMI (guide-page format; waits for the guide pages, James)
+life-insurance-for-cancer-survivors-uk-can-you-get-cover-after-treatment                        # held 2026-12-15  Life Insurance for Cancer Survivors UK (was due 16 Dec; overlaps the live after-cancer post, paused by James)
