@@ -1037,17 +1037,17 @@
   },
   {
    "source": "/contact-altrincham{/}?",
-   "destination": "/life-insurance-altrincham",
+   "destination": "/life-insurance-manchester",
    "statusCode": 301
   },
   {
    "source": "/contact-cheshire-east{/}?",
-   "destination": "/life-insurance-cheshire-east",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
    "source": "/contact-knutsford{/}?",
-   "destination": "/life-insurance-knutsford",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
@@ -1062,17 +1062,17 @@
   },
   {
    "source": "/contact-salford{/}?",
-   "destination": "/life-insurance-salford",
+   "destination": "/life-insurance-manchester",
    "statusCode": 301
   },
   {
    "source": "/contact-stockport{/}?",
-   "destination": "/life-insurance-stockport",
+   "destination": "/life-insurance-manchester",
    "statusCode": 301
   },
   {
    "source": "/contact-wilmslow{/}?",
-   "destination": "/life-insurance-wilmslow",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
@@ -1103,6 +1103,96 @@
   {
    "source": "/life-insurance/life-insurance-when-pregnant{/}?",
    "destination": "/life-insurance-when-pregnant",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-altrincham{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact%20Altrincham.dc.html{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact Altrincham.dc.html{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-salford{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact%20Salford.dc.html{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact Salford.dc.html{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-stockport{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact%20Stockport.dc.html{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact Stockport.dc.html{/}?",
+   "destination": "/life-insurance-manchester",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-cheshire-east{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact%20Cheshire%20East.dc.html{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact Cheshire East.dc.html{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-knutsford{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact%20Knutsford.dc.html{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact Knutsford.dc.html{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-wilmslow{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact%20Wilmslow.dc.html{/}?",
+   "destination": "/life-insurance-macclesfield",
+   "statusCode": 301
+  },
+  {
+   "source": "/Contact Wilmslow.dc.html{/}?",
+   "destination": "/life-insurance-macclesfield",
    "statusCode": 301
   },
   {
@@ -1456,36 +1546,6 @@
    "statusCode": 301
   },
   {
-   "source": "/Contact%20Altrincham.dc.html{/}?",
-   "destination": "/life-insurance-altrincham",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact Altrincham.dc.html{/}?",
-   "destination": "/life-insurance-altrincham",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact%20Cheshire%20East.dc.html{/}?",
-   "destination": "/life-insurance-cheshire-east",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact Cheshire East.dc.html{/}?",
-   "destination": "/life-insurance-cheshire-east",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact%20Knutsford.dc.html{/}?",
-   "destination": "/life-insurance-knutsford",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact Knutsford.dc.html{/}?",
-   "destination": "/life-insurance-knutsford",
-   "statusCode": 301
-  },
-  {
    "source": "/Contact%20Macclesfield.dc.html{/}?",
    "destination": "/life-insurance-macclesfield",
    "statusCode": 301
@@ -1503,36 +1563,6 @@
   {
    "source": "/Contact Manchester.dc.html{/}?",
    "destination": "/life-insurance-manchester",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact%20Salford.dc.html{/}?",
-   "destination": "/life-insurance-salford",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact Salford.dc.html{/}?",
-   "destination": "/life-insurance-salford",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact%20Stockport.dc.html{/}?",
-   "destination": "/life-insurance-stockport",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact Stockport.dc.html{/}?",
-   "destination": "/life-insurance-stockport",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact%20Wilmslow.dc.html{/}?",
-   "destination": "/life-insurance-wilmslow",
-   "statusCode": 301
-  },
-  {
-   "source": "/Contact Wilmslow.dc.html{/}?",
-   "destination": "/life-insurance-wilmslow",
    "statusCode": 301
   },
   {
@@ -4927,36 +4957,12 @@
    "destination": "/Contact.dc.html"
   },
   {
-   "source": "/life-insurance-altrincham",
-   "destination": "/Contact%20Altrincham.dc.html"
-  },
-  {
-   "source": "/life-insurance-cheshire-east",
-   "destination": "/Contact%20Cheshire%20East.dc.html"
-  },
-  {
-   "source": "/life-insurance-knutsford",
-   "destination": "/Contact%20Knutsford.dc.html"
-  },
-  {
    "source": "/life-insurance-macclesfield",
    "destination": "/Contact%20Macclesfield.dc.html"
   },
   {
    "source": "/life-insurance-manchester",
    "destination": "/Contact%20Manchester.dc.html"
-  },
-  {
-   "source": "/life-insurance-salford",
-   "destination": "/Contact%20Salford.dc.html"
-  },
-  {
-   "source": "/life-insurance-stockport",
-   "destination": "/Contact%20Stockport.dc.html"
-  },
-  {
-   "source": "/life-insurance-wilmslow",
-   "destination": "/Contact%20Wilmslow.dc.html"
   },
   {
    "source": "/critical-illness",

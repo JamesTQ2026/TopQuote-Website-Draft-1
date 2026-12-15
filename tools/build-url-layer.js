@@ -28,14 +28,8 @@ const PAGES = {
   '/careers': 'Careers.dc.html',
   '/consumer-duty': 'Consumer Duty.dc.html',
   '/contact': 'Contact.dc.html',
-  '/life-insurance-altrincham': 'Contact Altrincham.dc.html',
-  '/life-insurance-cheshire-east': 'Contact Cheshire East.dc.html',
-  '/life-insurance-knutsford': 'Contact Knutsford.dc.html',
   '/life-insurance-macclesfield': 'Contact Macclesfield.dc.html',
   '/life-insurance-manchester': 'Contact Manchester.dc.html',
-  '/life-insurance-salford': 'Contact Salford.dc.html',
-  '/life-insurance-stockport': 'Contact Stockport.dc.html',
-  '/life-insurance-wilmslow': 'Contact Wilmslow.dc.html',
   '/critical-illness': 'Critical Illness.dc.html',
   '/family-life-insurance': 'Family Life Insurance.dc.html',
   '/find-us': 'Find Us.dc.html',
@@ -54,6 +48,18 @@ const PAGES = {
   '/privacy-notice': 'Privacy Notice.html',
   '/terms-of-use': 'Terms of Use.html',
   '/kids-pass': 'kids-pass.html',
+};
+
+// Location pages folded into two (15 Dec 2026, James, option 2): the 8 town pages were 94-95% the same
+// text, so Google indexed none of them. Manchester and Macclesfield stay; Greater Manchester towns go to
+// Manchester, Cheshire towns to Macclesfield. The page files stay in the repo for a later local rewrite.
+const RETIRED_LOCATIONS = {
+  '/life-insurance-altrincham': ['Contact Altrincham.dc.html', '/life-insurance-manchester'],
+  '/life-insurance-salford': ['Contact Salford.dc.html', '/life-insurance-manchester'],
+  '/life-insurance-stockport': ['Contact Stockport.dc.html', '/life-insurance-manchester'],
+  '/life-insurance-cheshire-east': ['Contact Cheshire East.dc.html', '/life-insurance-macclesfield'],
+  '/life-insurance-knutsford': ['Contact Knutsford.dc.html', '/life-insurance-macclesfield'],
+  '/life-insurance-wilmslow': ['Contact Wilmslow.dc.html', '/life-insurance-macclesfield'],
 };
 
 // old WordPress URL -> clean URL, for pages whose slug changed or no longer exist
@@ -81,14 +87,14 @@ const MOVED = {
   '/home-insurance': '/',
   '/kids-pass-terms-and-conditions': '/kids-pass',
   '/referral-form': '/contact',
-  '/contact-altrincham': '/life-insurance-altrincham',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
-  '/contact-cheshire-east': '/life-insurance-cheshire-east',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
-  '/contact-knutsford': '/life-insurance-knutsford',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
+  '/contact-altrincham': '/life-insurance-manchester',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
+  '/contact-cheshire-east': '/life-insurance-macclesfield',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
+  '/contact-knutsford': '/life-insurance-macclesfield',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
   '/contact-macclesfield': '/life-insurance-macclesfield',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
   '/contact-manchester': '/life-insurance-manchester',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
-  '/contact-salford': '/life-insurance-salford',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
-  '/contact-stockport': '/life-insurance-stockport',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
-  '/contact-wilmslow': '/life-insurance-wilmslow',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
+  '/contact-salford': '/life-insurance-manchester',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
+  '/contact-stockport': '/life-insurance-manchester',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
+  '/contact-wilmslow': '/life-insurance-macclesfield',   // renamed 9 Nov 2026 (targets 'life insurance <town>')
   // Search Console export 17 Nov 2026: old addresses still shown in Google that 404'd
   '/trust-faq': '/blog-is-life-insurance-part-of-your-estate',
   '/privacy-policies': '/privacy-notice',
@@ -281,6 +287,10 @@ for (const [slug, to] of Object.entries(MERGED)) {
 
 // 1. old WP pages that moved, then older-generation URLs
 for (const [from, to] of Object.entries(MOVED)) r301(from, to);
+for (const [from, [file, to]] of Object.entries(RETIRED_LOCATIONS)) {
+  if (!PAGES[to]) throw new Error(`RETIRED_LOCATIONS ${from}: ${to} is not a page`);
+  r301(from, to); r301(enc(file), to); r301('/' + file, to);
+}
 for (const [from, to] of Object.entries(LEGACY)) {
   const post = to.match(/^\/blog-(.+)$/);
   if (post && !liveSlugs.includes(post[1])) throw new Error(`LEGACY ${from} points at a missing or unapproved post: ${to}`);
@@ -421,8 +431,8 @@ for (const f of OWN) {
 // Search Console had them as "Discovered - currently not indexed". Every footer now links to them,
 // just above the regulatory text. Markers: <!-- AREAS:START --> ... <!-- AREAS:END -->. Quote Experience.html is never touched.
 {
-  const TOWNS = [['manchester', 'Manchester'], ['stockport', 'Stockport'], ['salford', 'Salford'], ['altrincham', 'Altrincham'],
-    ['wilmslow', 'Wilmslow'], ['knutsford', 'Knutsford'], ['macclesfield', 'Macclesfield'], ['cheshire-east', 'Cheshire East']];
+  const TOWNS = [['manchester', 'Manchester'], ['manchester', 'Stockport'], ['manchester', 'Salford'], ['manchester', 'Altrincham'],
+    ['macclesfield', 'Macclesfield'], ['macclesfield', 'Wilmslow'], ['macclesfield', 'Knutsford'], ['macclesfield', 'Cheshire East']];
   for (const [t] of TOWNS) if (!PAGES['/life-insurance-' + t]) throw new Error('areas: /life-insurance-' + t + ' is not a page');
   const ANCHOR = 'is registered in England &amp; Wales, company number';
   const RE = /[ \t]*<!-- AREAS:START[\s\S]*?<!-- AREAS:END -->\r?\n?/g;
@@ -445,7 +455,7 @@ for (const f of OWN) {
     n++;
     if (html !== before) { fs.writeFileSync(fp, html); changed++; }
   }
-  console.log(`areas we cover: ${n} footers link the ${TOWNS.length} location pages (${changed} files changed)`);
+  console.log(`areas we cover: ${n} footers link ${TOWNS.length} towns to the location pages (${changed} files changed)`);
 }
 
 const vercel = { redirects, rewrites, headers };   // trailingSlash handled above, in one hop
