@@ -1864,3 +1864,12 @@ html .tq-ff-logo i { width: 8px; height: 8px; border-radius: 50%; background: #F
    Only the homepage's hero has the effect, so only it carries data-tq-zoom (About Us
    has a #heroPanel too, which must stay at its normal size). */
 x-dc #heroPanel[data-tq-zoom] { transform: scale(1.018); }
+
+/* Post heroes on iPhone (15 Dec 2026): Safari sized .hero-inner's height:100% against the 16/9
+   aspect-ratio height (about 240px on a phone) instead of the 480px min-height, so the centred title
+   overflowed upwards under the logo and left an empty band below. On phones the hero is a flex column
+   and the inner box grows to fill it, so no percentage height is involved. */
+@media (max-width: 900px) {
+  section:has(> .hero-inner) { aspect-ratio: auto !important; display: flex !important; flex-direction: column !important; }
+  section:has(> .hero-inner) > .hero-inner { height: auto !important; flex: 1 1 auto !important; width: 100%; box-sizing: border-box; }
+}
