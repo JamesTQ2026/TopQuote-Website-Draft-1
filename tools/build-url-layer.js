@@ -225,7 +225,8 @@ const held = new Set([...pending, ...scheduled]);
 const MERGED = {
   'family-life-insurance-2': '/blog-family-life-insurance',
   'life-insurance-after-divorce': '/blog-life-insurance-after-divorce-guide',
-  'single-vs-joint-life-insurance': '/blog-joint-life-insurance-vs-single-a-uk-guide',
+  'single-vs-joint-life-insurance': '/blog-joint-life-insurance-vs-two-single-policies-which-is-better',
+  'joint-life-insurance-vs-single-a-uk-guide': '/blog-joint-life-insurance-vs-two-single-policies-which-is-better',   // merged 16 Dec 2026 (James): duplicate of the 'Which Is Better?' post
   // 8 Dec 2026 (James's merge table): keep the address Google already ranks, approved copy on it
   'how-much-life-insurance-do-i-need-a-uk-guide': '/blog-how-much-life-insurance-do-you-need',      // post 04's copy now lives there
   'how-much-life-insurance-do-i-need-uk': '/blog-how-much-life-insurance-do-you-need',              // post 48: do not publish

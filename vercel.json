@@ -802,22 +802,42 @@
   },
   {
    "source": "/blog-single-vs-joint-life-insurance{/}?",
-   "destination": "/blog-joint-life-insurance-vs-single-a-uk-guide",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
    "statusCode": 301
   },
   {
    "source": "/blog-single-vs-joint-life-insurance.html{/}?",
-   "destination": "/blog-joint-life-insurance-vs-single-a-uk-guide",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
    "statusCode": 301
   },
   {
    "source": "/blog/:cat/single-vs-joint-life-insurance{/}?",
-   "destination": "/blog-joint-life-insurance-vs-single-a-uk-guide",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
    "statusCode": 301
   },
   {
    "source": "/blog/single-vs-joint-life-insurance{/}?",
-   "destination": "/blog-joint-life-insurance-vs-single-a-uk-guide",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-joint-life-insurance-vs-single-a-uk-guide{/}?",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog-joint-life-insurance-vs-single-a-uk-guide.html{/}?",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/:cat/joint-life-insurance-vs-single-a-uk-guide{/}?",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/joint-life-insurance-vs-single-a-uk-guide{/}?",
+   "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
    "statusCode": 301
   },
   {
@@ -2681,16 +2701,6 @@
    "statusCode": 301
   },
   {
-   "source": "/blog/:cat/joint-life-insurance-vs-single-a-uk-guide{/}?",
-   "destination": "/blog-joint-life-insurance-vs-single-a-uk-guide",
-   "statusCode": 301
-  },
-  {
-   "source": "/blog/joint-life-insurance-vs-single-a-uk-guide{/}?",
-   "destination": "/blog-joint-life-insurance-vs-single-a-uk-guide",
-   "statusCode": 301
-  },
-  {
    "source": "/blog/:cat/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
    "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
    "statusCode": 301
@@ -4448,11 +4458,6 @@
   {
    "source": "/is-red-wine-actually-good-for-you{/}?",
    "destination": "/blog-is-red-wine-actually-good-for-you",
-   "statusCode": 301
-  },
-  {
-   "source": "/joint-life-insurance-vs-single-a-uk-guide{/}?",
-   "destination": "/blog-joint-life-insurance-vs-single-a-uk-guide",
    "statusCode": 301
   },
   {
