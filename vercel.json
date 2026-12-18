@@ -601,26 +601,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk.html{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -2448,6 +2428,16 @@
   {
    "source": "/blog/how-ai-is-changing-gp-appointments-topquote{/}?",
    "destination": "/blog-how-ai-is-changing-gp-appointments-topquote",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/:cat/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
+   "destination": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
+   "destination": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk",
    "statusCode": 301
   },
   {
@@ -4338,6 +4328,11 @@
   {
    "source": "/how-ai-is-changing-gp-appointments-topquote{/}?",
    "destination": "/blog-how-ai-is-changing-gp-appointments-topquote",
+   "statusCode": 301
+  },
+  {
+   "source": "/how-are-life-insurance-premiums-calculated-in-the-uk{/}?",
+   "destination": "/blog-how-are-life-insurance-premiums-calculated-in-the-uk",
    "statusCode": 301
   },
   {
