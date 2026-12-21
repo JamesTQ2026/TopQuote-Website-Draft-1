@@ -681,26 +681,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know.html{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
-   "destination": "/blog-what-factors-affect-a-life-insurance-quote",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-relevant-life-insurance-uk{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -2781,6 +2761,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
+   "destination": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
+   "destination": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/life-insurance-for-married-couples-a-uk-guide{/}?",
    "destination": "/blog-life-insurance-for-married-couples-a-uk-guide",
    "statusCode": 301
@@ -4498,6 +4488,11 @@
   {
    "source": "/life-insurance-for-first-time-buyers-uk-what-you-need-to-know{/}?",
    "destination": "/blog-life-insurance-for-first-time-buyers-uk-what-you-need-to-know",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know{/}?",
+   "destination": "/blog-life-insurance-for-high-risk-occupations-what-uk-workers-need-to-know",
    "statusCode": 301
   },
   {
