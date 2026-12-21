@@ -280,6 +280,43 @@
     s.src = 'https://api.feefo.com/api/javascript/top-quote';
     (document.body || document.head).appendChild(s);
     hideFeefoDates();
+    watchCarousel();
+  }
+
+  // The Blog page redraws itself after loading, which can leave Feefo's carousel as an
+  // empty box (21 Dec 2026). If a carousel has drawn nothing, swap in a fresh one, which
+  // Feefo then fills. If that is still empty (Feefo down, or blocked by the visitor's
+  // browser), show the built-in reviews instead, so there is never a gap.
+  // Feefo draws inside a shadow root on an element within its tag, so its text is not
+  // visible from outside: look for a shadow root with something in it.
+  function hasDrawn(c) {
+    var els = c.querySelectorAll('*');
+    for (var i = 0; i < els.length; i++) {
+      if (els[i].shadowRoot && els[i].shadowRoot.textContent.trim()) return true;
+    }
+    return false;
+  }
+  function watchCarousel() {
+    var checks = 0;
+    var timer = setInterval(function () {
+      checks++;
+      var slots = document.querySelectorAll('[data-feefo-live]'), waiting = false;
+      for (var i = 0; i < slots.length; i++) {
+        var slot = slots[i], c = slot.querySelector('feefo-service-carousel');
+        if (!c || hasDrawn(c)) continue;                // not a carousel slot, or it has drawn
+        waiting = true;
+        if (checks === 3 || checks === 6) {
+          c.parentNode.replaceChild(document.createElement('feefo-service-carousel'), c);
+        } else if (checks >= 10) {
+          var back = slot.parentNode.querySelector('[data-feefo-fallback]');
+          if (back) {
+            slot.style.setProperty('display', 'none', 'important');
+            back.style.setProperty('display', 'block', 'important');
+          }
+        }
+      }
+      if (!waiting || checks >= 10) clearInterval(timer);
+    }, 1000);
   }
 
   // The review date under each reviewer's name is hidden (James, 9 Nov 2026).
