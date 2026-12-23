@@ -641,26 +641,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-life-insurance-and-mental-health-uk-can-you-still-get-cover{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -2731,6 +2711,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
+   "destination": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
+   "destination": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/life-insurance-and-tax{/}?",
    "destination": "/blog-life-insurance-and-tax",
    "statusCode": 301
@@ -4473,6 +4463,11 @@
   {
    "source": "/life-insurance-after-divorce-guide{/}?",
    "destination": "/blog-life-insurance-after-divorce-guide",
+   "statusCode": 301
+  },
+  {
+   "source": "/life-insurance-and-diabetes-uk-can-you-get-cover{/}?",
+   "destination": "/blog-life-insurance-and-diabetes-uk-can-you-get-cover",
    "statusCode": 301
   },
   {
