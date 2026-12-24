@@ -601,26 +601,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-level-term-life-insurance-uk-what-it-is-and-how-it-works{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -2661,6 +2641,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
+   "destination": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
+   "destination": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/key-steps-to-take-to-have-a-more-positive-mental-attitude{/}?",
    "destination": "/blog-key-steps-to-take-to-have-a-more-positive-mental-attitude",
    "statusCode": 301
@@ -4438,6 +4428,11 @@
   {
    "source": "/joint-life-insurance-vs-two-single-policies-which-is-better{/}?",
    "destination": "/blog-joint-life-insurance-vs-two-single-policies-which-is-better",
+   "statusCode": 301
+  },
+  {
+   "source": "/key-person-insurance-uk-what-it-is-and-why-businesses-need-it{/}?",
+   "destination": "/blog-key-person-insurance-uk-what-it-is-and-why-businesses-need-it",
    "statusCode": 301
   },
   {
