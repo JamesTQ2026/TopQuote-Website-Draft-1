@@ -581,26 +581,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-level-term-life-insurance-uk-what-it-is-and-how-it-works{/}?",
    "destination": "/blog",
    "statusCode": 302
@@ -2238,6 +2218,16 @@
   {
    "source": "/blog/family-always-comes-first{/}?",
    "destination": "/blog-family-always-comes-first",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/:cat/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works",
    "statusCode": 301
   },
   {
@@ -4243,6 +4233,11 @@
   {
    "source": "/essential-questions-to-ask-your-life-insurance-broker{/}?",
    "destination": "/blog-essential-questions-to-ask-your-life-insurance-broker",
+   "statusCode": 301
+  },
+  {
+   "source": "/family-income-benefit-uk-what-it-is-and-how-it-works{/}?",
+   "destination": "/blog-family-income-benefit-uk-what-it-is-and-how-it-works",
    "statusCode": 301
   },
   {
