@@ -641,26 +641,6 @@
    "statusCode": 302
   },
   {
-   "source": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained.html{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/:cat/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
-   "source": "/blog/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
-   "destination": "/blog",
-   "statusCode": 302
-  },
-  {
    "source": "/blog-family-life-insurance-2{/}?",
    "destination": "/blog-family-life-insurance",
    "statusCode": 301
@@ -3541,6 +3521,16 @@
    "statusCode": 301
   },
   {
+   "source": "/blog/:cat/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
+   "destination": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained",
+   "statusCode": 301
+  },
+  {
+   "source": "/blog/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
+   "destination": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained",
+   "statusCode": 301
+  },
+  {
    "source": "/blog/:cat/wsm{/}?",
    "destination": "/blog-wsm",
    "statusCode": 301
@@ -4843,6 +4833,11 @@
   {
    "source": "/worried{/}?",
    "destination": "/blog-worried",
+   "statusCode": 301
+  },
+  {
+   "source": "/writing-life-insurance-in-trust-uk-tax-rules-explained{/}?",
+   "destination": "/blog-writing-life-insurance-in-trust-uk-tax-rules-explained",
    "statusCode": 301
   },
   {
